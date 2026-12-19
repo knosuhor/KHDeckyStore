@@ -39,7 +39,7 @@ The custom channel replaces the selected Deckbrew channel; it does not merge wit
 | [Storage Cleaner](https://github.com/mcarlucci/decky-storage-cleaner) | Stable Deckbrew | Shader cache and compatibility-data cleanup |
 | [CSS Loader](https://github.com/DeckThemes/SDH-CssLoader) | Stable Deckbrew | Dynamic CSS themes for Steam UI |
 | [Pause Games](https://github.com/wynn1212/sdh-pausegames) | Stable Deckbrew | Pause and resume games |
-| [Decky Terminal](https://github.com/Alex4386/decky-terminal) | Stable Deckbrew | Terminal in Gaming Mode |
+| [Decky File Manager](https://github.com/Ciphay/Decky-File-Manager) | GitHub releases | `2.2.2`; older tags with inconsistent versions or Beta package names are skipped |
 | [SteamGridDB](https://github.com/SteamGridDB/decky-steamgriddb) | **Testing Deckbrew, pinned** | `1.9.0-2560f68`; stable `1.8.1` does not work with the owner's current stable Steam |
 | [Remove Decky Warnings](https://github.com/JDLKMR/Remove-Decky-Warnings) | GitHub releases | Removes third-party plugin and custom store warnings |
 | [LeGo2 Fan Control](https://github.com/codingadventures/LeGo2-Fan-Control) | GitHub releases | Normal ZIP, not debug. Root/direct EC access; do not run two fan controllers simultaneously, including Legion Go 2 Companion's fan control |

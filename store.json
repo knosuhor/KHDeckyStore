@@ -57,10 +57,12 @@
       "name": "Pause Games"
     },
     {
-      "id": 8,
-      "type": "store",
-      "source": "stable",
-      "name": "Decky Terminal"
+      "id": 12,
+      "type": "github",
+      "owner": "Ciphay",
+      "repo": "Decky-File-Manager",
+      "asset": "Decky-File-Manager-{version}.zip",
+      "image_url": "https://github.com/user-attachments/assets/50468f88-c707-47ac-a2e6-d70086b6c3c8"
     },
     {
       "id": 9,

@@ -260,6 +260,34 @@ class GithubPluginTest(unittest.TestCase):
         self.assertEqual(plugin["versions"][0]["hash"], "normal")
         self.assertNotIn("debug", plugin["versions"][0]["artifact"])
 
+    def test_decky_file_manager_skips_inconsistent_older_releases(self):
+        metadata = {"name": "Decky File Manager", "author": "Ciphay", "api_version": 2,
+                    "publish": {"description": "File manager", "tags": ["file-manager"]}}
+        releases = [
+            {"tag_name": "2.2.2", "published_at": "2026-12-03T23:00:22Z", "draft": False, "prerelease": False,
+             "assets": [asset("Decky-File-Manager-2.2.2.zip", "2.2.2", "current")]},
+            {"tag_name": "2.2", "published_at": "2026-11-12T14:45:32Z", "draft": False, "prerelease": False,
+             "assets": [asset("Decky-File-Manager-2.2.1.zip", "2.2", "mismatched")]},
+            {"tag_name": "2.0-Beta", "published_at": "2026-08-23T00:22:18Z", "draft": False, "prerelease": False,
+             "assets": [asset("Decky-Manager.zip", "2.0-Beta", "beta")]},
+        ]
+
+        def fake_gh(path):
+            return github_content(json.dumps(metadata)) if "/contents/" in path else releases
+
+        config = {"id": 12, "type": "github", "owner": "Ciphay", "repo": "Decky-File-Manager",
+                  "asset": "Decky-File-Manager-{version}.zip",
+                  "image_url": "https://example.test/file-manager.png"}
+        stats = {"cache": 0, "digest": 0, "download": 0}
+        with patch.object(build_store, "gh_json", side_effect=fake_gh):
+            plugin = build_store.github_plugin(config, {}, stats)
+        self.assertEqual(plugin["name"], "Decky File Manager")
+        self.assertEqual(plugin["description"], "File manager")
+        self.assertEqual(plugin["tags"], ["file-manager"])
+        self.assertEqual(plugin["image_url"], "https://example.test/file-manager.png")
+        self.assertEqual([v["name"] for v in plugin["versions"]], ["2.2.2"])
+        self.assertEqual(plugin["versions"][0]["hash"], "current")
+
 
 class ChangesTest(unittest.TestCase):
     old = {("DeckyEQ", "1.0.0", "url-1"), ("DeckyEQ", "1.1.0", "url-2")}
@@ -309,6 +337,11 @@ class ConfigTest(unittest.TestCase):
         self.assertEqual(lego2["id"], 11)
         self.assertEqual(lego2["ref"], "master")
         self.assertEqual(lego2["asset"], "LeGo2-Fan-Control-{version}.zip")
+        file_manager = next(p for p in config["plugins"] if p.get("repo") == "Decky-File-Manager")
+        self.assertEqual(file_manager["id"], 12)
+        self.assertEqual(file_manager["asset"], "Decky-File-Manager-{version}.zip")
+        self.assertFalse(any(p.get("repo") == "decky-terminal" or p.get("name") == "Decky Terminal"
+                             for p in config["plugins"]))
 
 
 if __name__ == "__main__":

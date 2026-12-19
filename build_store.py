@@ -189,16 +189,19 @@ def github_plugin(config, cache, stats):
         if release.get("draft") or release.get("prerelease"):
             continue
         tag = release["tag_name"]
-        version = version_from_tag(tag, prefix)
-        if not version:
+        base_version = version_from_tag(tag, prefix)
+        if not base_version:
             continue
-        filename = asset_filename(config, version, tag)
+        filename = asset_filename(config, base_version, tag)
         assets = [asset for asset in release.get("assets", [])
                   if asset.get("name") == filename]
         if len(assets) != 1:
             print("POMINIETE %s %s: oczekiwano jednego pliku %s, znaleziono %d"
                   % (repo, tag, filename, len(assets)))
             continue
+        # Some variants (Launch Options -with-store) embed a suffixed version
+        # in package.json. Decky compares that installed value with this name.
+        version = base_version + config.get("version_suffix", "")
         candidates.append((version, release, assets[0]))
 
     if not candidates:
@@ -227,9 +230,9 @@ def github_plugin(config, cache, stats):
         # Decky matches installed plugins by this exact plugin.json name.
         "name": name,
         "author": metadata.get("author", ""),
-        "description": config.get("description", publish.get("description", "")),
-        "tags": config.get("tags", publish.get("tags", ["utilities"])),
-        "image_url": config.get("image_url") or publish.get("image", ""),
+        "description": config.get("description", publish.get("description", metadata.get("description", ""))),
+        "tags": config.get("tags", publish.get("tags", metadata.get("tags", ["utilities"]))),
+        "image_url": config.get("image_url") or publish.get("image") or metadata.get("image", ""),
         "created": min(version["created"] for version in versions),
         "updated": max(version["created"] for version in versions),
         "downloads": sum(version["downloads"] for version in versions),

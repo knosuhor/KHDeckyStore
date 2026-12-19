@@ -180,38 +180,38 @@
     "image_url": "https://raw.githubusercontent.com/Wurielle/decky-launch-options/main/assets/screenshot.png",
     "created": "2026-11-15T19:14:56Z",
     "updated": "2026-12-02T09:53:03Z",
-    "downloads": 97,
+    "downloads": 98,
     "versions": [
       {
-        "name": "1.18.2",
+        "name": "1.18.2-with-store",
         "hash": "1672cc262a61d5bafa87cbca9f36e77acc295d266b2b0adff07356b0ad13126b",
         "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.2/decky-launch-options-with-store.zip",
         "created": "2026-12-02T09:53:03Z",
-        "downloads": 40
+        "downloads": 41
       },
       {
-        "name": "1.18.1",
+        "name": "1.18.1-with-store",
         "hash": "cb1aaa531eff957b7a33dce413d3e1dd9b0a03a1615e32cc95fd708732145cbb",
         "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.1/decky-launch-options-with-store.zip",
         "created": "2026-11-22T13:47:03Z",
         "downloads": 18
       },
       {
-        "name": "1.18.0",
+        "name": "1.18.0-with-store",
         "hash": "98f0ddcb4a5e344c88785bd8e34cd826eb0eea5d742130dd72102cfe39c1b978",
         "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.0/decky-launch-options-with-store.zip",
         "created": "2026-11-22T10:04:30Z",
         "downloads": 3
       },
       {
-        "name": "1.17.1",
+        "name": "1.17.1-with-store",
         "hash": "776dae853507a3cf55d8f33506b78f459175abb1ac7ec8c2ad2acd5b27441058",
         "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.1/decky-launch-options-with-store.zip",
         "created": "2026-11-15T20:36:43Z",
         "downloads": 22
       },
       {
-        "name": "1.17.0",
+        "name": "1.17.0-with-store",
         "hash": "ddb28752d6b839a6ee3fa1e79094be42e84b057ed78494329ca03398fbb299da",
         "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.0/decky-launch-options-with-store.zip",
         "created": "2026-11-15T19:14:56Z",
@@ -238,14 +238,14 @@
     "image_url": "https://raw.githubusercontent.com/eugeniosegala/MAKO/refs/heads/main/plugin/assets/mako-logo.webp",
     "created": "2026-08-18T11:25:51Z",
     "updated": "2026-12-16T17:36:54Z",
-    "downloads": 138206,
+    "downloads": 138248,
     "versions": [
       {
         "name": "5.8.0",
         "hash": "2a99d7db4ac204a629ccf8518ff9bd997adfc52f2420193b7e5d64109830df26",
         "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.8.0/MAKO-Decky-v5.8.0.zip",
         "created": "2026-12-16T17:36:54Z",
-        "downloads": 9895
+        "downloads": 9937
       },
       {
         "name": "5.5.0",
@@ -360,14 +360,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Storage%20Cleaner-9880dcffdd7e9f7db4b7016aec1b6553ffcb1614da3abcb7d608aa1e9d6fb6d6.png",
     "created": "2023-03-27T22:13:58Z",
     "updated": "2024-10-22T18:43:44Z",
-    "downloads": 472015,
+    "downloads": 472022,
     "versions": [
       {
         "name": "1.4.0",
         "hash": "1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591.zip",
         "created": "2024-10-22T18:43:44Z",
-        "downloads": 306723
+        "downloads": 306730
       },
       {
         "name": "1.3.1",
@@ -438,14 +438,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CSS%20Loader-521e6e0b59bd89ba3632f15b7a1463cb96127a8a43449d487a4e49b1f1cbafe2.png",
     "created": "2023-04-06T02:44:54Z",
     "updated": "2026-10-19T23:43:49Z",
-    "downloads": 1709378,
+    "downloads": 1709401,
     "versions": [
       {
         "name": "2.1.3",
         "hash": "99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231.zip",
         "created": "2026-10-19T23:43:49Z",
-        "downloads": 60889
+        "downloads": 60912
       },
       {
         "name": "2.1.2",
@@ -664,14 +664,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Pause%20Games-14da87b69a6682d5cee6644f03daa6e4b13655ef96061f097d963ac84a5ef9af.jpg",
     "created": "2022-08-17T20:32:47Z",
     "updated": "2026-10-20T15:04:35Z",
-    "downloads": 3499,
+    "downloads": 3500,
     "versions": [
       {
         "name": "1.0.3",
         "hash": "4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62.zip",
         "created": "2026-10-20T15:04:35Z",
-        "downloads": 3488
+        "downloads": 3489
       },
       {
         "name": "1.0.2",
@@ -828,14 +828,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SteamGridDB-1a938447c46d3d7816c87181c20b96ca438840cbdbb556c13c37cf1f923b3512.png",
     "created": "2026-12-18T09:00:21Z",
     "updated": "2026-12-18T09:00:21Z",
-    "downloads": 478,
+    "downloads": 484,
     "versions": [
       {
         "name": "1.9.0-2560f68",
         "hash": "3ae09be67799547ef8d7f56abea52cabbb3bedbd4c4358da47bee838897ff5e5",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3ae09be67799547ef8d7f56abea52cabbb3bedbd4c4358da47bee838897ff5e5.zip",
         "created": "2026-12-18T09:00:21Z",
-        "downloads": 478
+        "downloads": 484
       }
     ]
   },
@@ -852,14 +852,14 @@
     "image_url": "",
     "created": "2026-10-31T00:05:31Z",
     "updated": "2026-11-13T02:17:33Z",
-    "downloads": 951,
+    "downloads": 952,
     "versions": [
       {
         "name": "1.0.2",
         "hash": "8a983cf1e9f116658f62aa9aca57ac8d665a4f68a54a6d53cfd186d05dbecadc",
         "artifact": "https://github.com/JDLKMR/Remove-Decky-Warnings/releases/download/v1.0.2/Remove-Decky-Warnings.zip",
         "created": "2026-11-13T02:17:33Z",
-        "downloads": 701
+        "downloads": 702
       },
       {
         "name": "1.0.1",
@@ -874,6 +874,32 @@
         "artifact": "https://github.com/JDLKMR/Remove-Decky-Warnings/releases/download/v1.0.0/Remove-Decky-Warnings.zip",
         "created": "2026-10-31T00:05:31Z",
         "downloads": 156
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "LeGo2 Fan Control",
+    "author": "Luke Cama",
+    "description": "Full unrestricted fan control for the Legion Go 2",
+    "tags": [
+      "root",
+      "hardware",
+      "lenovo",
+      "fan",
+      "legion"
+    ],
+    "image_url": "https://raw.githubusercontent.com/codingadventures/LeGo2-Fan-Control/master/assets/LFC3.png",
+    "created": "2026-07-04T18:00:02Z",
+    "updated": "2026-07-04T18:00:02Z",
+    "downloads": 10,
+    "versions": [
+      {
+        "name": "0.260704",
+        "hash": "ecb5cc4895f61c29a8fd2b9a57adc9b6af8ab1ec554ea857a3dcdf0f82a3cd71",
+        "artifact": "https://github.com/codingadventures/LeGo2-Fan-Control/releases/download/v0.260704/LeGo2-Fan-Control-0.260704.zip",
+        "created": "2026-07-04T18:00:02Z",
+        "downloads": 10
       }
     ]
   }

@@ -26,7 +26,8 @@
       "type": "github",
       "owner": "Wurielle",
       "repo": "decky-launch-options",
-      "asset": "decky-launch-options-with-store.zip"
+      "asset": "decky-launch-options-with-store.zip",
+      "version_suffix": "-with-store"
     },
     {
       "id": 4,
@@ -76,6 +77,16 @@
       "asset": "Remove-Decky-Warnings.zip",
       "description": "Removes Decky Loader's third-party plugin install warning and custom plugin store warning.",
       "tags": ["utilities", "decky", "warnings"]
+    },
+    {
+      "id": 11,
+      "type": "github",
+      "owner": "codingadventures",
+      "repo": "LeGo2-Fan-Control",
+      "ref": "master",
+      "asset": "LeGo2-Fan-Control-{version}.zip",
+      "tags": ["root", "hardware", "lenovo", "fan", "legion"],
+      "image_url": "https://raw.githubusercontent.com/codingadventures/LeGo2-Fan-Control/master/assets/LFC3.png"
     }
   ]
 }

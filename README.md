@@ -4,7 +4,7 @@ A personal [Decky Loader](https://decky.xyz) store based on [RayekDeckyStore](ht
 
 [![Last commit](https://img.shields.io/github/last-commit/knosuhor/KHDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/knosuhor/KHDeckyStore/commits/main)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-9A6700?style=flat-square&logoColor=white&logo=opensourceinitiative)](LICENSE)
-[![Plugins](https://img.shields.io/badge/plugins-10-6E40C9?style=flat-square)](#plugins)
+[![Plugins](https://img.shields.io/badge/plugins-11-6E40C9?style=flat-square)](#plugins)
 
 [Installation](#installation) · [Plugins](#plugins) · [Refreshing](#refreshing) · [How it works](docs/GUIDE.md)
 
@@ -34,7 +34,7 @@ The custom channel replaces the selected Deckbrew channel; it does not merge wit
 |---|---|---|
 | [Legion Go 2 Companion](https://github.com/Rayekkk/LegionGo2Companion) | GitHub releases | Rayek's Legion Go companion |
 | [DeckyEQ](https://github.com/Rayekkk/DeckyEQ) | GitHub releases | Ten-band equalizer and per-game sound |
-| [Launch Options](https://github.com/Wurielle/decky-launch-options) | GitHub releases | Uses `decky-launch-options-with-store.zip`; only releases offering that variant are included |
+| [Launch Options](https://github.com/Wurielle/decky-launch-options) | GitHub releases | Uses `decky-launch-options-with-store.zip`; catalog versions include `-with-store` to match `package.json` and prevent update loops |
 | [MAKO - Frame Generation](https://github.com/eugeniosegala/MAKO) | GitHub releases | Only `plugin-v*` tags and `MAKO-Decky-v*.zip`; renderer packages are ignored |
 | [Storage Cleaner](https://github.com/mcarlucci/decky-storage-cleaner) | Stable Deckbrew | Shader cache and compatibility-data cleanup |
 | [CSS Loader](https://github.com/DeckThemes/SDH-CssLoader) | Stable Deckbrew | Dynamic CSS themes for Steam UI |
@@ -42,6 +42,9 @@ The custom channel replaces the selected Deckbrew channel; it does not merge wit
 | [Decky Terminal](https://github.com/Alex4386/decky-terminal) | Stable Deckbrew | Terminal in Gaming Mode |
 | [SteamGridDB](https://github.com/SteamGridDB/decky-steamgriddb) | **Testing Deckbrew, pinned** | `1.9.0-2560f68`; stable `1.8.1` does not work with the owner's current stable Steam |
 | [Remove Decky Warnings](https://github.com/JDLKMR/Remove-Decky-Warnings) | GitHub releases | Removes third-party plugin and custom store warnings |
+| [LeGo2 Fan Control](https://github.com/codingadventures/LeGo2-Fan-Control) | GitHub releases | Normal ZIP, not debug. Root/direct EC access; do not run two fan controllers simultaneously, including Legion Go 2 Companion's fan control |
+
+> **Fan-control warning:** LeGo2 Fan Control uses root and writes directly to the Legion Go 2 embedded controller. Use only one fan controller at a time — do not combine it with Legion Go 2 Companion's fan control. Its unrestricted curves can bypass hardware thermal limits, so use sensible values.
 
 SteamGridDB is intentionally pinned in `store.json`. After testing a newer testing build, update its `version` value deliberately. Do not replace the pin with an unreviewed tracking of the plugin's `main` branch.
 

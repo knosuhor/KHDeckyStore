@@ -10,7 +10,7 @@ A GitHub entry reads `plugin.json` for the exact plugin name and author, plus op
 
 ```json
 {
-  "id": 11,
+  "id": 12,
   "type": "github",
   "owner": "example",
   "repo": "my-decky-plugin",
@@ -24,6 +24,8 @@ A GitHub entry reads `plugin.json` for the exact plugin name and author, plus op
 - `tag_prefix` is optional. MAKO uses `plugin-v` so `render-v*` packages are excluded.
 - A leading `v` is removed after the prefix. Thus `v1.18.2` becomes `1.18.2`, and `plugin-v5.8.0` with prefix `plugin-v` becomes `5.8.0`.
 - `asset` supports `{owner}`, `{repo}`, `{tag}` and `{version}`. Launch Options uses the constant name `decky-launch-options-with-store.zip`. Only releases publishing that variant are included; older standard-only releases are intentionally omitted rather than mixed with the recipe-store variant.
+- `version_suffix` is appended to the catalog version after the asset name is matched. Launch Options uses `-with-store`, because its ZIP embeds `1.18.2-with-store` in `package.json`; publishing only `1.18.2` makes Decky repeatedly offer the same update.
+- Top-level `description`, `tags` and `image` in `plugin.json` are used as fallbacks when `publish` metadata is absent. Config values take precedence.
 - Versions are sorted numerically, not by publication date. This matters when an older release is published later.
 
 ### Stable or testing Deckbrew catalogs

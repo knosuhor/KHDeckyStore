@@ -170,12 +170,14 @@ class GithubPluginTest(unittest.TestCase):
             return github_content(json.dumps(metadata)) if "/contents/" in path else releases
 
         config = {"id": 3, "type": "github", "owner": "Wurielle",
-                  "repo": "decky-launch-options", "asset": "decky-launch-options-with-store.zip"}
+                  "repo": "decky-launch-options", "asset": "decky-launch-options-with-store.zip",
+                  "version_suffix": "-with-store"}
         stats = {"cache": 0, "digest": 0, "download": 0}
         with patch.object(build_store, "gh_json", side_effect=fake_gh):
             plugin = build_store.github_plugin(config, {}, stats)
         self.assertEqual(plugin["name"], "Launch Options")
-        self.assertEqual([v["name"] for v in plugin["versions"]], ["1.18.2", "1.17.0"])
+        self.assertEqual([v["name"] for v in plugin["versions"]],
+                         ["1.18.2-with-store", "1.17.0-with-store"])
         self.assertEqual(plugin["versions"][0]["hash"], "with-store")
         for version in plugin["versions"]:
             self.assertIn("with-store", version["artifact"])
@@ -231,6 +233,33 @@ class GithubPluginTest(unittest.TestCase):
         self.assertEqual([v["name"] for v in plugin["versions"]], ["1.0.2", "1.0.1"])
         self.assertEqual(plugin["versions"][0]["hash"], "new")
 
+    def test_lego2_fan_control_uses_normal_zip_and_top_level_description(self):
+        metadata = {"name": "LeGo2 Fan Control", "version": "0.260704", "author": "Luke Cama",
+                    "description": "Full unrestricted fan control for the Legion Go 2",
+                    "flags": ["root"], "api_version": 2}
+        releases = [
+            {"tag_name": "v0.260704", "published_at": "2026-07-04T18:00:02Z", "draft": False, "prerelease": False,
+             "assets": [asset("LeGo2-Fan-Control-0.260704-debug.zip", "0.260704", "debug"),
+                        asset("LeGo2-Fan-Control-0.260704.zip", "0.260704", "normal")]},
+        ]
+
+        def fake_gh(path):
+            return github_content(json.dumps(metadata)) if "/contents/" in path else releases
+
+        config = {"id": 11, "type": "github", "owner": "codingadventures", "repo": "LeGo2-Fan-Control",
+                  "ref": "master", "asset": "LeGo2-Fan-Control-{version}.zip", "tags": ["root", "hardware"],
+                  "image_url": "https://example.test/LFC3.png"}
+        stats = {"cache": 0, "digest": 0, "download": 0}
+        with patch.object(build_store, "gh_json", side_effect=fake_gh):
+            plugin = build_store.github_plugin(config, {}, stats)
+        self.assertEqual(plugin["name"], "LeGo2 Fan Control")
+        self.assertEqual(plugin["description"], "Full unrestricted fan control for the Legion Go 2")
+        self.assertEqual(plugin["tags"], ["root", "hardware"])
+        self.assertEqual(plugin["image_url"], "https://example.test/LFC3.png")
+        self.assertEqual([v["name"] for v in plugin["versions"]], ["0.260704"])
+        self.assertEqual(plugin["versions"][0]["hash"], "normal")
+        self.assertNotIn("debug", plugin["versions"][0]["artifact"])
+
 
 class ChangesTest(unittest.TestCase):
     old = {("DeckyEQ", "1.0.0", "url-1"), ("DeckyEQ", "1.1.0", "url-2")}
@@ -266,15 +295,20 @@ class ConfigTest(unittest.TestCase):
             worker = handle.read()
         build_store.validate_config(config)
         self.assertIn(config["pages_url"], worker)
-        self.assertEqual(len(config["plugins"]), 10)
+        self.assertEqual(len(config["plugins"]), 11)
         steamgriddb = next(p for p in config["plugins"] if p.get("name") == "SteamGridDB")
         self.assertEqual(steamgriddb["source"], "testing")
         self.assertEqual(steamgriddb["version"], "1.9.0-2560f68")
         launch = next(p for p in config["plugins"] if p.get("repo") == "decky-launch-options")
         self.assertEqual(launch["asset"], "decky-launch-options-with-store.zip")
+        self.assertEqual(launch["version_suffix"], "-with-store")
         remove = next(p for p in config["plugins"] if p.get("repo") == "Remove-Decky-Warnings")
         self.assertEqual(remove["id"], 10)
         self.assertEqual(remove["asset"], "Remove-Decky-Warnings.zip")
+        lego2 = next(p for p in config["plugins"] if p.get("repo") == "LeGo2-Fan-Control")
+        self.assertEqual(lego2["id"], 11)
+        self.assertEqual(lego2["ref"], "master")
+        self.assertEqual(lego2["asset"], "LeGo2-Fan-Control-{version}.zip")
 
 
 if __name__ == "__main__":

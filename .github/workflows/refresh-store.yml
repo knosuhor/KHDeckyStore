@@ -1,7 +1,7 @@
-# Checks the plugin repositories every hour and adds a new release to plugins.json (old versions always stay; a
-# version that vanishes from GitHub stops the run instead). Download counts behind the Store tab's sorting are
-# committed only on the Monday run and on demand from the Actions tab, so the hourly run commits only for a new
-# release. GitHub Pages then republishes plugins.json and worker.js serves it.
+# Refreshes the mixed GitHub/stable/testing catalog from store.json every hour. Old versions stay; a version
+# that vanishes upstream stops the run instead. SteamGridDB remains pinned to its reviewed testing version until
+# store.json is changed deliberately. Download-only changes wait for the Monday run and manual dispatch; new
+# releases, hashes, artifacts and metadata are committed hourly. GitHub Pages republishes plugins.json and Worker serves it.
 name: Refresh store
 
 on:
@@ -38,17 +38,21 @@ jobs:
       - name: Commit when it changed
         env:
           ADDED: ${{ steps.build.outputs.added }}
+          CHANGED: ${{ steps.build.outputs.changed }}
           FULL: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * 1' }}
         run: |
           if git diff --quiet -- plugins.json; then
             echo "plugins.json unchanged"
             exit 0
           fi
-          if [ -z "$ADDED" ] && [ "$FULL" != "true" ]; then
+          if [ "$CHANGED" != "true" ] && [ "$FULL" != "true" ]; then
             echo "Only download counts changed; they are committed on the weekly run"
             exit 0
           fi
-          message="store: weekly refresh of releases and download counts"
+          message="store: refresh catalog content"
+          if [ "$FULL" = "true" ]; then
+            message="store: weekly refresh of releases and download counts"
+          fi
           [ -n "$ADDED" ] && message="store: add $ADDED"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,183 +1,66 @@
-<p><img src="docs/banner.png" alt="RayekDeckyStore: All my Decky plugins" width="100%"></p>
+# KHDeckyStore
 
-<div align="center">
+A personal [Decky Loader](https://decky.xyz) store based on [RayekDeckyStore](https://github.com/Rayekkk/RayekDeckyStore). It combines selected GitHub releases with entries from the stable and testing Deckbrew catalogs.
 
-[![Last commit](https://img.shields.io/github/last-commit/Rayekkk/RayekDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/Rayekkk/RayekDeckyStore/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/knosuhor/KHDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/knosuhor/KHDeckyStore/commits/main)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-9A6700?style=flat-square&logoColor=white&logo=opensourceinitiative)](LICENSE)
-[![Plugins](https://img.shields.io/badge/plugins-8-6E40C9?style=flat-square)](#plugins)
-[![System](https://img.shields.io/badge/system-SteamOS-0E7490?style=flat-square&logoColor=white&logo=steam)](#installation)
+[![Plugins](https://img.shields.io/badge/plugins-9-6E40C9?style=flat-square)](#plugins)
 
-**All my Decky Loader plugins in one store.** Add one address and they install and update through Decky's own **Store** tab, like plugins from the official store.
-
-[Installation](#installation) · [Plugins](#plugins) · [Common problems](#common-problems) · **[How it works](docs/GUIDE.md)**
-
-</div>
+[Installation](#installation) · [Plugins](#plugins) · [Refreshing](#refreshing) · [How it works](docs/GUIDE.md)
 
 ## Installation
 
-1. Install [Decky Loader](https://decky.xyz) if you do not already have it.
-2. In Gaming Mode, open **Quick Access Menu → Decky → Settings → General**.
-3. Set **Store channel** to **Custom** and paste this address:
+1. Enable **GitHub Pages** for this repository from the `main` branch and `/ (root)`. The catalog must be available at:
 
    ```
-   https://decky.rayek.workers.dev
+   https://knosuhor.github.io/KHDeckyStore/plugins.json
    ```
 
-4. Open Decky's **Store** tab and install what you need.
+2. Deploy `worker.js` as a Cloudflare Worker. Its `STORE` constant already points to the address above.
+3. In Gaming Mode, open **Quick Access Menu → Decky → Settings → General**.
+4. Set **Store channel** to **Custom** and paste the URL of your deployed Worker, for example:
 
-Already have one of my plugins? **About → Use Rayek's store** in the plugin does the same.
+   ```
+   https://YOUR-WORKER.workers.dev
+   ```
 
-Plugins from the official store stay installed, but get no update offers while this channel is selected. To go back, set **Store channel** to **Default**. Plugins installed from here stay installed too.
+5. Open Decky's **Store** tab and install the plugins you need.
+
+The custom channel replaces the selected Deckbrew channel; it does not merge with it automatically. This repository performs that merge in `plugins.json`. Plugins already installed remain installed when switching channels.
 
 ## Plugins
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/LegionGo2Companion"><img src="assets/LegionGo2Companion.png" alt="Legion Go 2 Companion"></a>
+| Plugin | Catalog source | Notes |
+|---|---|---|
+| [Legion Go 2 Companion](https://github.com/Rayekkk/LegionGo2Companion) | GitHub releases | Rayek's Legion Go companion |
+| [DeckyEQ](https://github.com/Rayekkk/DeckyEQ) | GitHub releases | Ten-band equalizer and per-game sound |
+| [Launch Options](https://github.com/Wurielle/decky-launch-options) | GitHub releases | Uses `decky-launch-options.zip`, not the recipe-store variant |
+| [MAKO - Frame Generation](https://github.com/eugeniosegala/MAKO) | GitHub releases | Only `plugin-v*` tags and `MAKO-Decky-v*.zip`; renderer packages are ignored |
+| [Storage Cleaner](https://github.com/mcarlucci/decky-storage-cleaner) | Stable Deckbrew | Shader cache and compatibility-data cleanup |
+| [CSS Loader](https://github.com/DeckThemes/SDH-CssLoader) | Stable Deckbrew | Dynamic CSS themes for Steam UI |
+| [Pause Games](https://github.com/wynn1212/sdh-pausegames) | Stable Deckbrew | Pause and resume games |
+| [Decky Terminal](https://github.com/Alex4386/decky-terminal) | Stable Deckbrew | Terminal in Gaming Mode |
+| [SteamGridDB](https://github.com/SteamGridDB/decky-steamgriddb) | **Testing Deckbrew, pinned** | `1.9.0-2560f68`; stable `1.8.1` does not work with the owner's current stable Steam |
 
-<div align="center">
+SteamGridDB is intentionally pinned in `store.json`. After testing a newer testing build, update its `version` value deliberately. Do not replace the pin with an unreviewed tracking of the plugin's `main` branch.
 
-**[Legion Go 2 Companion](https://github.com/Rayekkk/LegionGo2Companion)**
+## Refreshing
 
-[![Release](https://img.shields.io/github/v/release/Rayekkk/LegionGo2Companion?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/LegionGo2Companion/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/LegionGo2Companion/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/LegionGo2Companion/releases)
+The **Refresh store** workflow runs hourly and can also be started from **Actions → Refresh store → Run workflow**. It rebuilds `plugins.json`, runs the tests and commits new releases, hash/artifact corrections and metadata changes. Download-count-only changes are committed on the weekly run.
 
-</div>
-
-TDP, fans, vibration, lighting, buttons, gyro, controller firmware, battery and HDR fixes for the Legion Go 2, also in Desktop Mode. Early beta on the Legion Go and Legion Go S.
-
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/Ayaneo3Companion"><img src="assets/Ayaneo3Companion.png" alt="AYANEO 3 Companion"></a>
-
-<div align="center">
-
-**[AYANEO 3 Companion](https://github.com/Rayekkk/Ayaneo3Companion)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/Ayaneo3Companion?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/Ayaneo3Companion/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/Ayaneo3Companion/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/Ayaneo3Companion/releases)
-
-</div>
-
-TDP, fans, vibration, lighting, extra buttons, Magic Modules, charge bypass, speaker tuning and OLED support for the AYANEO 3.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/DeckyEQ"><img src="assets/DeckyEQ.png" alt="DeckyEQ"></a>
-
-<div align="center">
-
-**[DeckyEQ](https://github.com/Rayekkk/DeckyEQ)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyEQ?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyEQ/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyEQ/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyEQ/releases)
-
-</div>
-
-Ten-band equalizer with a curve editor, bass, treble, stereo width, volume boost, presets and a sound for each game.
-
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/DeckyVibranceHDR"><img src="assets/DeckyVibranceHDR.png" alt="Decky Vibrance HDR"></a>
-
-<div align="center">
-
-**[Decky Vibrance HDR](https://github.com/Rayekkk/DeckyVibranceHDR)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyVibranceHDR?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyVibranceHDR/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyVibranceHDR/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyVibranceHDR/releases)
-
-</div>
-
-Color saturation for SDR and HDR, adjusted to the built-in screen of your handheld, also per game.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/FSR4Injector"><img src="assets/FSR4Injector.png" alt="FSR4 Injector"></a>
-
-<div align="center">
-
-**[FSR4 Injector](https://github.com/Rayekkk/FSR4Injector)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/FSR4Injector?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/FSR4Injector/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/FSR4Injector/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/FSR4Injector/releases)
-
-</div>
-
-AMD's official FSR 4.1 in games with FSR 3.1 or newer, for handhelds with RDNA 3.5 graphics such as the Radeon 890M.
-
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/DeckyLS"><img src="assets/DeckyLS.png" alt="DeckyLS"></a>
-
-<div align="center">
-
-**[DeckyLS](https://github.com/Rayekkk/DeckyLS)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyLS?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyLS/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyLS/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyLS/releases)
-
-</div>
-
-Lossless Scaling frame generation, 2× to 8× per game, changed while you play. Needs Lossless Scaling from Steam.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/DeckyReshade"><img src="assets/DeckyReshade.png" alt="DeckyReshade"></a>
-
-<div align="center">
-
-**[DeckyReshade](https://github.com/Rayekkk/DeckyReshade)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyReshade?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyReshade/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyReshade/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyReshade/releases)
-
-</div>
-
-ReShade, AutoHDR and RenoDX HDR mods for Windows games, set up per game without launch options.
-
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Rayekkk/SpotiDeck"><img src="assets/SpotiDeck.png" alt="SpotiDeck"></a>
-
-<div align="center">
-
-**[SpotiDeck](https://github.com/Rayekkk/SpotiDeck)**
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/SpotiDeck?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/SpotiDeck/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/SpotiDeck/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/SpotiDeck/releases)
-
-</div>
-
-Spotify player with your library and a balance between game and music volume. Needs Spotify Premium and your own free Spotify developer app.
-
-</td>
-</tr>
-</table>
-
-Each plugin's page lists its requirements and what was tested.
+A missing plugin, a disappeared old version or a missing pinned version stops the build without overwriting the previous catalog. See [the guide](docs/GUIDE.md) for local builds and intentional removals.
 
 ## Common problems
 
 | What you see | What to do |
 |---|---|
-| The **Store** tab keeps loading | Check that the address is exactly `https://decky.rayek.workers.dev` and that the handheld is online |
-| A new version is not there yet | The store looks for new releases every hour. Try again later |
-| Legion Go 2 Companion says it is paused | Uninstall the older plugins it replaces, see its [installation steps](https://github.com/Rayekkk/LegionGo2Companion#installation) |
+| The **Store** tab keeps loading | Check the Worker URL, CORS preflight and that the handheld is online |
+| The Worker returns `Upstream returned 404` | Enable GitHub Pages and confirm the catalog URL above |
+| A new version is not there yet | Run **Refresh store** manually or wait for the hourly run |
+| SteamGridDB should move to another build | Test it first, then change its pinned `version` in `store.json` |
 
-Problem with a plugin? Open an issue in that plugin's repository. Problem with the store itself? [Open it here](https://github.com/Rayekkk/RayekDeckyStore/issues).
-
-## AI disclosure
-
-Most of this code was written by AI. I'm an IT engineer, I know what this code does, and I run it on my own hardware. Bugs are on me, not the AI.
+Problem with a plugin? Open an issue in that plugin's repository. Problem with the store itself? [Open it here](https://github.com/knosuhor/KHDeckyStore/issues).
 
 ## About this project
 
-The store is released under the [BSD 3-Clause](LICENSE) license. Every plugin has its own license in its repository. Not affiliated with Valve, Lenovo, AYANEO or the Decky Loader team.
+Based on [RayekDeckyStore](https://github.com/Rayekkk/RayekDeckyStore), released under the [BSD 3-Clause](LICENSE) license. Every plugin has its own license in its repository. Not affiliated with Valve or the Decky Loader team.

@@ -1,0 +1,72 @@
+{
+  "pages_url": "https://knosuhor.github.io/KHDeckyStore/plugins.json",
+  "sources": {
+    "stable": "https://plugins.deckbrew.xyz/plugins",
+    "testing": "https://testing.deckbrew.xyz/plugins"
+  },
+  "plugins": [
+    {
+      "id": 1,
+      "type": "github",
+      "owner": "Rayekkk",
+      "repo": "LegionGo2Companion",
+      "asset": "LegionGo2Companion-{version}.zip",
+      "image_url": "https://raw.githubusercontent.com/knosuhor/KHDeckyStore/main/assets/LegionGo2Companion.png"
+    },
+    {
+      "id": 2,
+      "type": "github",
+      "owner": "Rayekkk",
+      "repo": "DeckyEQ",
+      "asset": "DeckyEQ-{version}.zip",
+      "image_url": "https://raw.githubusercontent.com/knosuhor/KHDeckyStore/main/assets/DeckyEQ.png"
+    },
+    {
+      "id": 3,
+      "type": "github",
+      "owner": "Wurielle",
+      "repo": "decky-launch-options",
+      "asset": "decky-launch-options.zip"
+    },
+    {
+      "id": 4,
+      "type": "github",
+      "owner": "eugeniosegala",
+      "repo": "MAKO",
+      "plugin_json": "plugin/plugin.json",
+      "tag_prefix": "plugin-v",
+      "asset": "MAKO-Decky-v{version}.zip"
+    },
+    {
+      "id": 5,
+      "type": "store",
+      "source": "stable",
+      "name": "Storage Cleaner"
+    },
+    {
+      "id": 6,
+      "type": "store",
+      "source": "stable",
+      "name": "CSS Loader"
+    },
+    {
+      "id": 7,
+      "type": "store",
+      "source": "stable",
+      "name": "Pause Games"
+    },
+    {
+      "id": 8,
+      "type": "store",
+      "source": "stable",
+      "name": "Decky Terminal"
+    },
+    {
+      "id": 9,
+      "type": "store",
+      "source": "testing",
+      "name": "SteamGridDB",
+      "version": "1.9.0-2560f68"
+    }
+  ]
+}

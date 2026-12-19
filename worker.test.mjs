@@ -7,15 +7,21 @@ import { test } from 'node:test';
 const source = readFileSync(new URL('./worker.js', import.meta.url), 'utf8');
 const worker = await import('data:text/javascript,' + encodeURIComponent(source));
 const plugins = JSON.parse(readFileSync(new URL('./plugins.json', import.meta.url), 'utf8'));
+const config = JSON.parse(readFileSync(new URL('./store.json', import.meta.url), 'utf8'));
 
 globalThis.fetch = async () => new Response(JSON.stringify(plugins), { status: 200 });
 const get = (path, method = 'GET') => worker.default.fetch(new Request('https://decky.example' + path, { method }));
 
-test('/versions is the name -> [newest version, sha256] map Decky 3.3.1 expects', async () => {
+test('/versions returns the newest version, hash and optional artifact Decky expects', async () => {
   for (const path of ['/versions', '/versions/']) {
     const body = await (await get(path)).json();
     assert.ok(!Array.isArray(body));
-    for (const p of plugins) assert.deepEqual(body[p.name], [p.versions[0].name, p.versions[0].hash]);
+    for (const p of plugins) {
+      const newest = p.versions[0];
+      const expected = [newest.name, newest.hash];
+      if (newest.artifact) expected.push(newest.artifact);
+      assert.deepEqual(body[p.name], expected);
+    }
   }
 });
 
@@ -61,4 +67,15 @@ test('preflight is answered with the header Decky sends', async () => {
 test('a plugin without versions is left out instead of breaking the map', () => {
   assert.deepEqual(worker.versionMap([{ name: 'A', versions: [] }, { name: 'B', versions: [{ name: '1.0.0', hash: 'h' }] }]),
     { B: ['1.0.0', 'h'] });
+});
+
+test('a custom artifact is passed through so updates do not use the official CDN', () => {
+  const artifact = 'https://github.com/example/plugin/releases/download/1.0.0/plugin.zip';
+  assert.deepEqual(worker.versionMap([{ name: 'A', versions: [{ name: '1.0.0', hash: 'h', artifact }] }]),
+    { A: ['1.0.0', 'h', artifact] });
+});
+
+test('the worker reads the catalog from this fork\'s GitHub Pages URL', () => {
+  assert.ok(source.includes(config.pages_url));
+  assert.ok(!source.includes('rayekkk.github.io'));
 });

@@ -14,13 +14,13 @@
 // stays where it is and build_store.py still owns it; nothing here needs
 // redeploying when a plugin is released.
 //
-// Decky 3.3.1 checks installed plugins for updates at <store>/versions and
-// expects {"Plugin name": ["version", "sha256"]}, not the plugin list; a list
-// there makes it reject the answer, so no update is ever offered. That map is
-// built from the same plugins.json (versions[0] is the newest, build_store.py
-// keeps that order).
+// Decky checks installed plugins for updates at <store>/versions and expects
+// {"Plugin name": ["version", "sha256", "artifact?"]}, not the plugin list.
+// The optional artifact is important for GitHub releases: without it Decky
+// falls back to the official CDN, which does not carry those ZIPs. The map is
+// built from the same plugins.json (versions[0] is the newest).
 
-const STORE = 'https://rayekkk.github.io/RayekDeckyStore/plugins.json';
+const STORE = 'https://knosuhor.github.io/KHDeckyStore/plugins.json';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -86,7 +86,10 @@ export function versionMap(plugins) {
   const map = {};
   for (const plugin of plugins) {
     const newest = plugin.versions?.[0];
-    if (newest) map[plugin.name] = [newest.name, newest.hash];
+    if (!newest) continue;
+    const version = [newest.name, newest.hash];
+    if (newest.artifact) version.push(newest.artifact);
+    map[plugin.name] = version;
   }
   return map;
 }

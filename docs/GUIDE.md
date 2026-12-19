@@ -1,61 +1,91 @@
-# How RayekDeckyStore works
+# How KHDeckyStore works
 
-Looking for the address or the plugins? They are in the [README](../README.md).
+`plugins.json` is the complete store. Decky fetches it through `worker.js`, displays the plugin list and downloads each ZIP from its `artifact` URL. `build_store.py` regenerates the catalog from `store.json`.
 
-There is no server. `plugins.json` is the entire store: Decky fetches it, parses it as a list
-of plugins, and downloads each zip straight from its own GitHub release.
+## Source types
 
-`build_store.py` regenerates the file. It reads `plugin.json` from each plugin repo on GitHub for the
-name, author, description and tags, lists published stable releases, and hashes each new
-published zip so Decky can verify what it downloaded. Every version already in the store stays: if one disappears
-from GitHub, the script stops and leaves `plugins.json` as it is (to retire a version, delete it from
-`plugins.json` by hand). Store artwork is kept in `assets/` and plugin IDs stay stable. Draft and prerelease versions are excluded. **The address never changes.**
+### GitHub releases
 
-```bash
-python build_store.py
-git commit -am "Refresh the store" && git push
+A GitHub entry reads `plugin.json` for the exact plugin name, author, description, tags and image. It then selects published, non-draft, non-prerelease releases and matches one ZIP per release.
+
+```json
+{
+  "id": 10,
+  "type": "github",
+  "owner": "example",
+  "repo": "my-decky-plugin",
+  "plugin_json": "plugin.json",
+  "tag_prefix": "v",
+  "asset": "my-decky-plugin-{version}.zip"
+}
 ```
 
-The file is served by GitHub Pages from `main`, and `worker.js` fronts it at the address
-above. A push takes a minute or so to appear.
+- `plugin_json` and `ref` are optional; their defaults are `plugin.json` and `main`.
+- `tag_prefix` is optional. MAKO uses `plugin-v` so `render-v*` packages are excluded.
+- A leading `v` is removed after the prefix. Thus `v1.18.2` becomes `1.18.2`, and `plugin-v5.8.0` with prefix `plugin-v` becomes `5.8.0`.
+- `asset` supports `{owner}`, `{repo}`, `{tag}` and `{version}`. Launch Options uses the constant name `decky-launch-options.zip`, which deliberately excludes `decky-launch-options-with-store.zip`.
+- Versions are sorted numerically, not by publication date. This matters when an older release is published later.
 
-The rebuild runs by itself every hour (`.github/workflows/refresh-store.yml`), so a new release reaches the store
-within about an hour without any manual step. The hourly run commits only when a new version appeared; fresh
-download counts are committed on the Monday run. Run it at any time from **Actions → Refresh store → Run workflow**
-(that run also commits download counts).
+### Stable or testing Deckbrew catalogs
 
-### Why a worker in front of GitHub Pages
+A store entry filters one of the URLs in `sources` by the exact plugin name:
 
-The worker exists for one reason. Decky adds an `X-Decky-Version` header, which makes the
-request non-simple, so the browser sends a `OPTIONS` preflight first and only issues the real
-`GET` if the answer names that header. **No static host answers it:** GitHub Pages replies
-405, `raw.githubusercontent` 403, and jsDelivr replies 200 but without
-`Access-Control-Allow-Headers`, which the browser rejects just the same. A blocked request
-leaves the store spinning forever rather than showing an error, because `Store.tsx` has no
-`catch` around the fetch.
+```json
+{
+  "id": 9,
+  "type": "store",
+  "source": "testing",
+  "name": "SteamGridDB",
+  "version": "1.9.0-2560f68"
+}
+```
 
-It also answers `/versions`, which Decky 3.3.1 calls to check installed plugins for updates: there it returns
-`{"Plugin name": ["newest version", "sha256"]}` built from the same `plugins.json`, the shape the official store
-uses. Without it Decky rejects the answer and never offers an update.
+Without `version`, all versions supplied by the upstream catalog are retained. With `version`, only that exact build is included. If the plugin or pinned build disappears, the build fails and leaves the previous `plugins.json` untouched.
 
-Sorting is the store's job too: the Store tab asks for `?sort_by=name|date|downloads&sort_direction=asc|desc`,
-and the worker sorts by the `created` and `downloads` fields `build_store.py` writes (date means the plugin's first
-release, as in the official store). Download counts are as of the last run of `build_store.py`.
+Deckbrew entries normally omit `artifact`, because Decky falls back to `https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/<hash>.zip`. The generator makes that URL explicit. This lets the custom Worker pass the artifact through `/versions` too.
 
-The worker reads whatever `plugins.json` currently says, so a plugin release never needs it redeployed; only a
-change to `worker.js` itself does. `node --test worker.test.mjs` checks it against this repository's `plugins.json`.
+## IDs, names and hashes
 
-### What `plugins.json` has to get right
+- IDs are assigned in `store.json` and must be unique. Reordering entries does not change them.
+- `name` must match the plugin's `plugin.json` exactly; Decky uses it to match installed plugins and updates.
+- Every version has a SHA-256 `hash` and an `artifact` URL.
+- Cached hashes are reused only when GitHub's asset digest still matches. New assets use GitHub's published SHA-256 digest; if no digest is available, the ZIP is downloaded and hashed on every build so a replaced asset cannot retain a stale hash.
+- The newest version is first because Decky compares `versions[0]` during update checks.
 
-Three details, all handled by the generator:
+## Build and test
 
-- **`artifact`** must be present on every version. Without it Decky falls back to the official
-  CDN, which does not have these plugins.
-- **`hash`** is the SHA-256 of the zip and is verified after download; a mismatch refuses the
-  install.
-- **`name`** must match `plugin.json` exactly, because that is how Decky matches an installed
-  plugin against a store entry when it checks for updates.
+```bash
+python -W error -m unittest test_build_store.py
+python build_store.py
+node --test worker.test.mjs
+```
 
-## Development
+The unit tests use fixtures and do not fetch the network. A real build reads GitHub and both selected Deckbrew catalogs. `GH_TOKEN` is optional locally and is supplied by GitHub Actions.
 
-`python -m unittest test_build_store.py` checks the script and `node --test worker.test.mjs` checks the worker.
+The removal guard stops the build if any old plugin version disappears. A missing output is treated as a first build, but an existing unreadable, malformed or non-list `plugins.json` fails instead of being treated as empty. For an intentional catalog migration or removal only, run:
+
+```bash
+python build_store.py --allow-remove
+```
+
+The first build after forking RayekDeckyStore needs this flag once because the old, unrelated catalog is being replaced. Scheduled Actions never use this flag.
+
+Output is written through a temporary file and renamed only after all plugins and checks succeed.
+
+## Worker and deployment
+
+GitHub Pages serves the raw catalog from `main` at the `pages_url` in `store.json`. The same URL must appear as `STORE` in `worker.js`; tests check that they match.
+
+The Worker is required because Decky sends `X-Decky-Version`, causing a CORS preflight. Static GitHub hosting does not answer that preflight correctly. The Worker also:
+
+- answers `OPTIONS` with the required CORS headers;
+- serves the catalog and Decky's sorting parameters;
+- answers `/versions` with `{"Plugin name": ["version", "sha256", "artifact?"]}`.
+
+The optional third array item is the artifact URL. It prevents updates of GitHub-hosted plugins from falling back to the official CDN, which does not carry those ZIPs.
+
+Deploy `worker.js` to Cloudflare Workers, enable GitHub Pages, then use the Worker URL as Decky's **Custom Store URL**. Changing only `plugins.json` does not require redeploying the Worker; changing `worker.js` does.
+
+## Automation
+
+`.github/workflows/refresh-store.yml` runs hourly and on manual dispatch. It tests the generator and Worker, rebuilds the catalog and commits new releases, hash/artifact corrections and metadata changes. Old-version removal stops the run. The generator compares catalog content without `downloads` fields, so only download-count changes wait for the weekly run or manual dispatch. All GitHub release pages are fetched, avoiding an accidental 100-release truncation.

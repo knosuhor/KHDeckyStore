@@ -1,6 +1,6 @@
 [
   {
-    "id": 7,
+    "id": 1,
     "name": "Legion Go 2 Companion",
     "author": "Rayek",
     "description": "TDP, fan curves, vibration, lighting, button mapping, gyro, controller firmware, battery and HDR fixes for Legion Go 2, plus a Desktop Mode app. Beta on Legion Go and Go S.",
@@ -16,268 +16,113 @@
       "power",
       "cpu"
     ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/LegionGo2Companion.png",
+    "image_url": "https://raw.githubusercontent.com/knosuhor/KHDeckyStore/main/assets/LegionGo2Companion.png",
     "created": "2026-09-06T21:38:26Z",
     "updated": "2026-12-08T21:25:05Z",
-    "downloads": 4512,
+    "downloads": 4843,
     "versions": [
       {
         "name": "2.5.0",
         "hash": "e8c1790e70fdcd972abb924ef9c7e2e68198d9793fcebcf0bb281f6196f12797",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.5.0/LegionGo2Companion-2.5.0.zip",
         "created": "2026-12-08T21:25:05Z",
-        "downloads": 238
+        "downloads": 411
       },
       {
         "name": "2.4.2",
         "hash": "5d88731f0a7eb857e7676a4594a9995d69c5d02904d6b67ce2805775e03dafc5",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.2/LegionGo2Companion-2.4.2.zip",
         "created": "2026-11-12T08:31:23Z",
-        "downloads": 969
+        "downloads": 981
       },
       {
         "name": "2.4.1",
         "hash": "3cbed2ec9481a037ed86d97b609cabe479ae47e71cfe07bdda4f1bc7a310a269",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.1/LegionGo2Companion-2.4.1.zip",
         "created": "2026-11-03T18:38:24Z",
-        "downloads": 412
+        "downloads": 424
       },
       {
         "name": "2.4.0",
         "hash": "b6687593a815db1f28e5611f604a89099b84c0f045d6028b1e9f69ed805f3215",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.0/LegionGo2Companion-2.4.0.zip",
         "created": "2026-10-26T15:11:12Z",
-        "downloads": 536
+        "downloads": 548
       },
       {
         "name": "2.3.0",
         "hash": "08cf606d7ced0bd9f51ec67cfd28b716d282325d1d7ab0efd4c58df9274e2d4c",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.3.0/LegionGo2Companion-2.3.0.zip",
         "created": "2026-10-22T14:16:25Z",
-        "downloads": 268
+        "downloads": 280
       },
       {
         "name": "2.2.1",
         "hash": "6a4a996476bbc67496c6918612b994d4c887219abd59df540180b38a4a226f1b",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.2.1/LegionGo2Companion-2.2.1.zip",
         "created": "2026-10-19T22:08:00Z",
-        "downloads": 218
+        "downloads": 230
       },
       {
         "name": "2.2.0",
         "hash": "95ab39925f6a2866557ec02a0270dfd962cf6eb3d45005af7429e1f109bcca89",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.2.0/LegionGo2Companion-2.2.0.zip",
         "created": "2026-10-18T19:50:06Z",
-        "downloads": 189
+        "downloads": 201
       },
       {
         "name": "2.1.0",
         "hash": "c0e96b7208f749e2ace94f3c4174e590649c2b6f57abf752fddef92089ce60d1",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.1.0/LegionGo2Companion-2.1.0.zip",
         "created": "2026-10-11T18:41:56Z",
-        "downloads": 332
+        "downloads": 344
       },
       {
         "name": "2.0.0",
         "hash": "a50ff243726039643a86c866b0d0cb095e4c2e8978af131e31070fbb8df674a1",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.0.0/LegionGo2Companion-2.0.0.zip",
         "created": "2026-10-10T20:47:26Z",
-        "downloads": 183
+        "downloads": 195
       },
       {
         "name": "1.0.4",
         "hash": "266e7714c1483b24c799d634aec655559c558322da859003aab5db4bfe3aef82",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.4/LegionGo2Companion-1.0.4.zip",
         "created": "2026-09-23T21:47:04Z",
-        "downloads": 312
+        "downloads": 326
       },
       {
         "name": "1.0.3",
         "hash": "a6803d1d8e8f36b913214f56e6c7fa70d29362de0757436f03db6bdd6bd82bec",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.3/LegionGo2Companion-1.0.3.zip",
         "created": "2026-09-18T18:11:12Z",
-        "downloads": 220
+        "downloads": 232
       },
       {
         "name": "1.0.2",
         "hash": "8744b46c1b4404365c09337c25b9e41a6bbf748af31f01161331f71adb37ad83",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.2/LegionGo2Companion-1.0.2.zip",
         "created": "2026-09-14T15:55:19Z",
-        "downloads": 209
+        "downloads": 221
       },
       {
         "name": "1.0.1",
         "hash": "e6a0eadc31ff0f6657647653b31a2b76082a44d254d1f9cabf69c78eb9dcd4a7",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.1/LegionGo2Companion-1.0.1.zip",
         "created": "2026-09-09T14:04:47Z",
-        "downloads": 226
+        "downloads": 238
       },
       {
         "name": "1.0.0",
         "hash": "dff56d297c9b5f066bd13c1f55f611e9b6353bf6a0ccccb07bbc93db7a683b21",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.0/LegionGo2Companion-1.0.0.zip",
         "created": "2026-09-06T21:38:26Z",
-        "downloads": 200
+        "downloads": 212
       }
     ]
   },
   {
-    "id": 4,
-    "name": "AYANEO 3 Companion",
-    "author": "Rayek",
-    "description": "TDP, fan curves, vibration, lighting, extra buttons, Magic Modules, charging bypass, speaker tuning and OLED/HDR support for AYANEO 3.",
-    "tags": [
-      "root",
-      "hardware",
-      "rgb",
-      "remap",
-      "controller",
-      "power",
-      "cpu",
-      "battery",
-      "audio",
-      "speakers"
-    ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/Ayaneo3Companion.png",
-    "created": "2026-08-23T20:51:35Z",
-    "updated": "2026-12-08T21:19:27Z",
-    "downloads": 1045,
-    "versions": [
-      {
-        "name": "1.5.0",
-        "hash": "7e9ae861b020329a6a883f2e866c0d897b7c5075d6716f2d89f5fab3c25c82a9",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.5.0/Ayaneo3Companion-1.5.0.zip",
-        "created": "2026-12-08T21:19:27Z",
-        "downloads": 94
-      },
-      {
-        "name": "1.4.0",
-        "hash": "447ad52ea103008395c8c6d9b63e85dde4aa4e5e0139d79916db76a7427d5ddf",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.4.0/Ayaneo3Companion-1.4.0.zip",
-        "created": "2026-11-15T18:10:54Z",
-        "downloads": 406
-      },
-      {
-        "name": "1.3.0",
-        "hash": "d52e25dc10c1220270d4b60eb70ce14326c88ad21170f8ddfa4331502b6a9644",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.3.0/Ayaneo3Companion-1.3.0.zip",
-        "created": "2026-10-24T12:24:55Z",
-        "downloads": 390
-      },
-      {
-        "name": "1.2.0",
-        "hash": "b1c9a5529b3f5a4dee88ca275d285bb6347092a5f7e90db07b87b24725b4f651",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.2.0/Ayaneo3Companion-1.2.0.zip",
-        "created": "2026-10-10T14:23:34Z",
-        "downloads": 72
-      },
-      {
-        "name": "1.1.0",
-        "hash": "92815351d662fad2168f9eb7f60d8e22e6d3b33addd4aee37ae2fdb47450f2bf",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.1.0/Ayaneo3Companion-1.1.0.zip",
-        "created": "2026-09-06T00:25:44Z",
-        "downloads": 34
-      },
-      {
-        "name": "1.0.2",
-        "hash": "6cc2ad2f92bbf36a719c7d29cabf6957395ee191d135d3d7a5a1546b33e7fa4e",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.0.2/Ayaneo3Companion-1.0.2.zip",
-        "created": "2026-08-25T17:19:01Z",
-        "downloads": 29
-      },
-      {
-        "name": "1.0.1",
-        "hash": "32257a2919c5eb9253b2247e0cc2c8099793263d43449dc99d82bf04c0c6e290",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.0.1/Ayaneo3Companion-1.0.1.zip",
-        "created": "2026-08-24T19:49:16Z",
-        "downloads": 15
-      },
-      {
-        "name": "1.0.0",
-        "hash": "37c7a98b219bc00cfdc6d40f9886ab183a308fad76e1d652f198e964cf10c30a",
-        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.0.0/Ayaneo3Companion-1.0.0.zip",
-        "created": "2026-08-23T20:51:35Z",
-        "downloads": 5
-      }
-    ]
-  },
-  {
-    "id": 5,
-    "name": "Decky Vibrance HDR",
-    "author": "Rayek",
-    "description": "Saturation control under gamescope for SDR and HDR, calibrated from the built-in panel's EDID.",
-    "tags": [
-      "display",
-      "color",
-      "colour",
-      "screen",
-      "oled"
-    ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyVibranceHDR.png",
-    "created": "2026-07-28T20:41:10Z",
-    "updated": "2026-12-08T18:46:27Z",
-    "downloads": 4019,
-    "versions": [
-      {
-        "name": "1.4.0",
-        "hash": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.4.0/DeckyVibranceHDR-1.4.0.zip",
-        "created": "2026-12-08T18:46:27Z",
-        "downloads": 145
-      },
-      {
-        "name": "1.3.0",
-        "hash": "a8560711894c30d251392cbaa2fa80b3d09274a13fd9e775323b06f6fe34f631",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.3.0/DeckyVibranceHDR-1.3.0.zip",
-        "created": "2026-10-30T16:42:39Z",
-        "downloads": 1254
-      },
-      {
-        "name": "1.2.0",
-        "hash": "e92c3b9580e9e0a604487570902dda588d803845152787d121a60bf8fe233dd5",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.2.0/DeckyVibranceHDR-1.2.0.zip",
-        "created": "2026-10-21T16:43:46Z",
-        "downloads": 342
-      },
-      {
-        "name": "1.1.1",
-        "hash": "bd3ccf13afa69d81e56e6d17ebf9e9e83f3b76daeae13c4c691757c343c3c5ea",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.1.1/DeckyVibranceHDR-1.1.1.zip",
-        "created": "2026-10-10T23:32:41Z",
-        "downloads": 308
-      },
-      {
-        "name": "1.1.0",
-        "hash": "3b8576406a46906f9a0c3451abd80f9a7cd8cde09a438959e2a43404446ce509",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.1.0/DeckyVibranceHDR-1.1.0.zip",
-        "created": "2026-10-10T14:16:38Z",
-        "downloads": 206
-      },
-      {
-        "name": "1.0.2",
-        "hash": "55ed340fb6dac45bc8d192611ce2ca33150e0cbce902eef7e9001438843f61e0",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.0.2/DeckyVibranceHDR-1.0.2.zip",
-        "created": "2026-09-14T16:37:48Z",
-        "downloads": 509
-      },
-      {
-        "name": "1.0.1",
-        "hash": "8bbf5601ea5b9e9865329773f05e7a9a8e8496303a6bb447a7da5a00c61407de",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.0.1/DeckyVibranceHDR-1.0.1.zip",
-        "created": "2026-08-09T16:35:39Z",
-        "downloads": 703
-      },
-      {
-        "name": "1.0.0",
-        "hash": "c5fbde7be36a9212b85b8db87e495217b174b617a433385bd43ffec5a9aef159",
-        "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.0.0/DeckyVibranceHDR-1.0.0.zip",
-        "created": "2026-07-28T20:41:10Z",
-        "downloads": 552
-      }
-    ]
-  },
-  {
-    "id": 8,
+    "id": 2,
     "name": "DeckyEQ",
     "author": "Rayek",
     "description": "Live 10-band equalizer: curve editor, bass, treble, stereo width, volume boost with a limiter, presets and per-game sound.",
@@ -288,17 +133,17 @@
       "speakers",
       "headphones"
     ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyEQ.png",
+    "image_url": "https://raw.githubusercontent.com/knosuhor/KHDeckyStore/main/assets/DeckyEQ.png",
     "created": "2026-09-07T19:52:39Z",
     "updated": "2026-12-08T20:23:26Z",
-    "downloads": 1054,
+    "downloads": 1143,
     "versions": [
       {
         "name": "1.2.0",
         "hash": "b9c0a2afb47d97a216b49a42af7c0cdba00666050a9ec9957c663feda8a627b8",
         "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.2.0/DeckyEQ-1.2.0.zip",
         "created": "2026-12-08T20:23:26Z",
-        "downloads": 102
+        "downloads": 191
       },
       {
         "name": "1.1.1",
@@ -324,188 +169,834 @@
     ]
   },
   {
-    "id": 6,
-    "name": "SpotiDeck",
-    "author": "Rayek",
-    "description": "Spotify playback, library, search and playlists in Decky, with a game/music volume balance. Needs Spotify Premium and your own free Spotify developer app.",
+    "id": 3,
+    "name": "Launch Options",
+    "author": "Wurielle",
+    "description": "Manage launch options for your games with ease.",
     "tags": [
-      "audio",
-      "music",
-      "player",
-      "podcasts"
+      "launch options",
+      "quality of life"
     ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/SpotiDeck.png",
-    "created": "2026-09-06T21:21:23Z",
-    "updated": "2026-12-08T20:47:24Z",
-    "downloads": 1528,
+    "image_url": "https://raw.githubusercontent.com/Wurielle/decky-launch-options/main/assets/screenshot.png",
+    "created": "2026-01-25T06:57:38Z",
+    "updated": "2026-12-18T19:04:04Z",
+    "downloads": 10144,
     "versions": [
       {
-        "name": "2.1.0",
-        "hash": "17aef029f7d0518707dfd6cfb25deb92b93302db187b84027c5f025c841f7cfa",
-        "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/2.1.0/SpotiDeck-2.1.0.zip",
-        "created": "2026-12-08T20:47:24Z",
-        "downloads": 108
+        "name": "1.18.2",
+        "hash": "ca9893fcf85a0abe552c2de82aa733a8a9f1176351bb1e3e0048c24c0d0915fc",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.2/decky-launch-options.zip",
+        "created": "2026-12-02T09:53:03Z",
+        "downloads": 376
       },
       {
-        "name": "2.0.0",
-        "hash": "f74e7b863545bc4b432da77e0e04649949c8818a451f0ef980f009a77e933404",
-        "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/2.0.0/SpotiDeck-2.0.0.zip",
-        "created": "2026-12-03T22:52:34Z",
-        "downloads": 107
+        "name": "1.18.1",
+        "hash": "413939758cacf245bb2d96510f0cc8cb5d2a60eb9ead65f87f2028151db50861",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.1/decky-launch-options.zip",
+        "created": "2026-11-22T13:47:03Z",
+        "downloads": 353
       },
       {
-        "name": "1.1.1",
-        "hash": "0ececbeb51a51e9839a131248a592db35ad426ebb3c14a95722de348fe3f467f",
-        "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/1.1.1/SpotiDeck-1.1.1.zip",
-        "created": "2026-09-15T17:29:39Z",
-        "downloads": 1031
+        "name": "1.18.0",
+        "hash": "00b8b80d866052de3f75c9bef8bd58e96fce5839c0d5c360db3d94e1abb762e7",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.0/decky-launch-options.zip",
+        "created": "2026-11-22T10:04:30Z",
+        "downloads": 13
+      },
+      {
+        "name": "1.17.1",
+        "hash": "28fbe54609d1b7657c790a3ec590a2d80f4ef7cffc83598304b63744f9348c26",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.1/decky-launch-options.zip",
+        "created": "2026-11-15T20:36:43Z",
+        "downloads": 307
+      },
+      {
+        "name": "1.17.0",
+        "hash": "4a97a2d18b974f9720f37a88b4e679a00bb7f12b7ed7ccf3ce398a31725a0601",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.0/decky-launch-options.zip",
+        "created": "2026-11-15T19:14:56Z",
+        "downloads": 35
+      },
+      {
+        "name": "1.16.1",
+        "hash": "685a6cd500e7ff297e03684fd6776db9546ef3c2658e5cd686596d7f2e5edc9b",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.16.1/decky-launch-options.zip",
+        "created": "2026-09-10T12:26:06Z",
+        "downloads": 1687
+      },
+      {
+        "name": "1.16.0",
+        "hash": "e0379852dda3925e250d351b42dde372d86a02d4e5b59d861715d2ceb3771260",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.16.0/decky-launch-options.zip",
+        "created": "2026-09-09T21:54:56Z",
+        "downloads": 350
+      },
+      {
+        "name": "1.15.0",
+        "hash": "7d6d31cfc5ff235c46f5a1865ba7e67018126afed902b81d37c66e65413d22f2",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.15.0/decky-launch-options.zip",
+        "created": "2026-09-08T16:12:47Z",
+        "downloads": 350
+      },
+      {
+        "name": "1.14.0",
+        "hash": "377c1625de950b071e275e65c48e8c7869c7717de4a4878970fb74414e95a668",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.14.0/decky-launch-options.zip",
+        "created": "2026-08-01T08:27:08Z",
+        "downloads": 674
+      },
+      {
+        "name": "1.13.0",
+        "hash": "2130e3e6ffc9f45ee000380eeb8aae59a43067e68f38969c232334727dabf6f4",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.13.0/decky-launch-options.zip",
+        "created": "2026-07-19T16:24:29Z",
+        "downloads": 395
+      },
+      {
+        "name": "1.12.0",
+        "hash": "3537fbd4d8ef91a5666ab67da7d46e77c802b546a955285942b93aea65d937b7",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.12.0/decky-launch-options.zip",
+        "created": "2026-07-04T10:37:56Z",
+        "downloads": 379
+      },
+      {
+        "name": "1.11.0",
+        "hash": "9a858e0cbb339f9b00b61f671821539b5e5136d853af1d5bc70962c45ab20d2a",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.11.0/decky-launch-options.zip",
+        "created": "2026-07-01T22:23:50Z",
+        "downloads": 363
+      },
+      {
+        "name": "1.10.0",
+        "hash": "15b97fe5f951f29fb689c8a8e11ae0098be893f6769c589c2d85ceccb1adc76d",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.10.0/decky-launch-options.zip",
+        "created": "2026-06-28T12:03:10Z",
+        "downloads": 365
+      },
+      {
+        "name": "1.9.3",
+        "hash": "e3ee67535f86dcd0938ae02506c1c3597c590d32ce86234e5335d6477f0f0b89",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.3/decky-launch-options.zip",
+        "created": "2026-12-18T19:04:04Z",
+        "downloads": 36
+      },
+      {
+        "name": "1.9.2",
+        "hash": "df62033c96d5495077fd4aeb506fb6f208815e67dacd2f3754afffef03341d6c",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.2/decky-launch-options.zip",
+        "created": "2026-03-26T20:53:49Z",
+        "downloads": 106
+      },
+      {
+        "name": "1.9.1",
+        "hash": "e8d824c59e828096e4988e675065f2b7894a5ef8dff914d0d5a2a9021344b8d0",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.1/decky-launch-options.zip",
+        "created": "2026-03-26T06:51:43Z",
+        "downloads": 354
+      },
+      {
+        "name": "1.9.0",
+        "hash": "9830d4e98b1e379429d7826331cbf9468ff996c05ac2d0a7f01a81048d7bcf82",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.0/decky-launch-options.zip",
+        "created": "2026-03-16T06:11:50Z",
+        "downloads": 348
+      },
+      {
+        "name": "1.8.1",
+        "hash": "1749a877feaaffa6c7c779f8f2042641d186094151d75bde4db883b65b8b05b2",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.8.1/decky-launch-options.zip",
+        "created": "2026-03-01T07:49:01Z",
+        "downloads": 385
+      },
+      {
+        "name": "1.8.0",
+        "hash": "ee354ab71a4b3b076c4d426819fb6c4a72f7d2206d9a6a51b2bdee5f251680df",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.8.0/decky-launch-options.zip",
+        "created": "2026-02-15T12:00:03Z",
+        "downloads": 29
+      },
+      {
+        "name": "1.7.0",
+        "hash": "fbffbf9ee8a7950bb32980f4277c0ffd9a631fe186a520b6c4098c9b4d2225b4",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.7.0/decky-launch-options.zip",
+        "created": "2026-02-14T09:34:43Z",
+        "downloads": 364
+      },
+      {
+        "name": "1.6.0",
+        "hash": "9015e44795e2a92ef5101af3ec04a579a74442b9b54b1bdc1973c7c00570fbad",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.6.0/decky-launch-options.zip",
+        "created": "2026-02-12T06:35:41Z",
+        "downloads": 355
+      },
+      {
+        "name": "1.5.0",
+        "hash": "578f4403a79416257d9b90ab0c022fb595f8cf32986220c5ee8e36ada9acd39b",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.5.0/decky-launch-options.zip",
+        "created": "2026-02-07T10:03:30Z",
+        "downloads": 368
+      },
+      {
+        "name": "1.4.0",
+        "hash": "4fd2b2d36eb9008f3d5c3bf9ef3cebb5ab7d1ff652f569c8f0a43b56962a5cf5",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.4.0/decky-launch-options.zip",
+        "created": "2026-02-04T19:16:41Z",
+        "downloads": 359
+      },
+      {
+        "name": "1.3.0",
+        "hash": "10281962f0bf44b55b31bf0c069c9589bb1fd6af7938f9c6028b425c83697262",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.3.0/decky-launch-options.zip",
+        "created": "2026-02-01T22:22:52Z",
+        "downloads": 356
+      },
+      {
+        "name": "1.2.1",
+        "hash": "7774c842ab6a88891493cd35aeb5f4d6819482d6eaa0b4eeae7f0fc425965924",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.2.1/decky-launch-options.zip",
+        "created": "2026-01-31T19:50:57Z",
+        "downloads": 364
+      },
+      {
+        "name": "1.2.0",
+        "hash": "f08584d6723a4c65acda939cadb7edad1483b84f1449fbefc719b904b153ebdc",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.2.0/decky-launch-options.zip",
+        "created": "2026-01-31T15:10:40Z",
+        "downloads": 356
       },
       {
         "name": "1.1.0",
-        "hash": "08b53199dfa295542866151aea3acc68e9a3141654d7001221e71efd56611c56",
-        "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/1.1.0/SpotiDeck-1.1.0.zip",
-        "created": "2026-09-07T17:14:52Z",
-        "downloads": 150
+        "hash": "9cc2fc0d53208330263d3ef0d69a78af2b2a26b926b9df0903f9c9c2f03d2af8",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.1.0/decky-launch-options.zip",
+        "created": "2026-01-26T20:48:20Z",
+        "downloads": 349
       },
       {
         "name": "1.0.0",
-        "hash": "1ff8241b272da3f0a0f2bb8d39a5c78e5a925a5da811e6f536aeac3de440fc90",
-        "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/1.0.0/SpotiDeck-1.0.0.zip",
-        "created": "2026-09-06T21:21:23Z",
-        "downloads": 132
+        "hash": "f0514e73936541a40482be74e14c7445b978bd2345ea04bf4b1bedcfaec14e47",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.0.0/decky-launch-options.zip",
+        "created": "2026-01-25T06:57:38Z",
+        "downloads": 368
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "MAKO - Frame Generation",
+    "author": "Eugenio Segala",
+    "description": "MAKO brings frame generation, Vulkan-powered spatial scaling, and bundled shaders to Steam Deck, Steam Machine, and SteamOS gaming.",
+    "tags": [
+      "installer",
+      "vulkan",
+      "mako",
+      "framegen",
+      "lossless-scaling",
+      "scaling",
+      "shaders",
+      "vkbasalt",
+      "steam-machine"
+    ],
+    "image_url": "https://raw.githubusercontent.com/eugeniosegala/MAKO/refs/heads/main/plugin/assets/mako-logo.webp",
+    "created": "2026-08-18T11:25:51Z",
+    "updated": "2026-12-16T17:36:54Z",
+    "downloads": 137245,
+    "versions": [
+      {
+        "name": "5.8.0",
+        "hash": "2a99d7db4ac204a629ccf8518ff9bd997adfc52f2420193b7e5d64109830df26",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.8.0/MAKO-Decky-v5.8.0.zip",
+        "created": "2026-12-16T17:36:54Z",
+        "downloads": 8951
+      },
+      {
+        "name": "5.5.0",
+        "hash": "ef847cabed7effb96e7bb0707973996d3264856776702f6a4815d5d30092b2b7",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.5.0/MAKO-Decky-v5.5.0.zip",
+        "created": "2026-11-30T16:49:44Z",
+        "downloads": 25736
+      },
+      {
+        "name": "5.0.0",
+        "hash": "26188b2c1f7152292acf13c155987a29a4e32f27609b00584fa80064ff78f9ae",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.0.0/MAKO-Decky-v5.0.0.zip",
+        "created": "2026-11-12T17:35:51Z",
+        "downloads": 19914
+      },
+      {
+        "name": "4.6.0",
+        "hash": "ed111c166629aa8399d9ec18c04b2271bce9620b710d6a92a6a67346adc176da",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v4.6.0/MAKO-Decky-v4.6.0.zip",
+        "created": "2026-10-21T14:11:41Z",
+        "downloads": 14795
+      },
+      {
+        "name": "4.5.0",
+        "hash": "f6371f9c0cd571e1c92127b60147cce8c1a5a216ff6a31923cee2e070265f7b8",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v4.5.0/MAKO-Decky-v4.5.0.zip",
+        "created": "2026-10-13T11:47:43Z",
+        "downloads": 7181
+      },
+      {
+        "name": "4.0.0",
+        "hash": "798404a5c5c2f3c157909f1a3c3e087b5522216953eb60648d29f71e979bb7e7",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v4.0.0/MAKO-Decky-v4.0.0.zip",
+        "created": "2026-09-28T16:20:23Z",
+        "downloads": 9839
+      },
+      {
+        "name": "3.3.0",
+        "hash": "1179fdfe963ca77a4a4971458380a9c8109bc110508f15527aed8a7afb7c9b84",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v3.3.0/MAKO-Decky-v3.3.0.zip",
+        "created": "2026-09-18T16:37:18Z",
+        "downloads": 7058
+      },
+      {
+        "name": "3.2.1",
+        "hash": "56d0c23ffc93ca93bd619e294b9618b97ec469c9f1bc40381e439f7665b76a62",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v3.2.1/MAKO-Decky-v3.2.1.zip",
+        "created": "2026-09-08T22:52:59Z",
+        "downloads": 8976
+      },
+      {
+        "name": "3.2.0",
+        "hash": "c506d5ca6d53493edee08d300055fcda403941442d1e1dba1526e89ecd1a5cac",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v3.2.0/MAKO-Decky-v3.2.0.zip",
+        "created": "2026-09-08T14:33:58Z",
+        "downloads": 676
+      },
+      {
+        "name": "3.1.0",
+        "hash": "cbd896acb1a282d9cc6af4efb01b291a1c50bf448b1a4428f4f26a0b0c802556",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v3.1.0/MAKO-Decky-v3.1.0.zip",
+        "created": "2026-09-03T16:41:53Z",
+        "downloads": 6996
+      },
+      {
+        "name": "3.0.0",
+        "hash": "a87bdde18297252434dd4da2b8bed4917048fabb103aaab59dfa193490179e0c",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v3.0.0/MAKO-Decky-v3.0.0.zip",
+        "created": "2026-09-01T15:22:50Z",
+        "downloads": 4191
+      },
+      {
+        "name": "2.2.0",
+        "hash": "621ad66bd40f12b416e8112bb78e1aae55a96bf7fe14439b95fca1cf89324089",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v2.2.0/MAKO-Decky-v2.2.0.zip",
+        "created": "2026-08-25T16:10:17Z",
+        "downloads": 8906
+      },
+      {
+        "name": "2.1.0",
+        "hash": "75836617713893ec48e18fcd37c7b3af4dd7f6b0a05cdcaebcb7e941ed1677d6",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v2.1.0/MAKO-Decky-v2.1.0.zip",
+        "created": "2026-08-21T13:23:56Z",
+        "downloads": 8471
+      },
+      {
+        "name": "2.0.0",
+        "hash": "5a801dab4d0171a8b50fcb032479aedc644efebe684c4dd984e86fd5e7fec3f1",
+        "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v2.0.0/MAKO-Decky-v2.0.0.zip",
+        "created": "2026-08-18T11:25:51Z",
+        "downloads": 5555
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Storage Cleaner",
+    "author": "Matt Carlucci",
+    "description": "Quickly visualize, select and clear shader cache and compatibility data.",
+    "tags": [
+      "cache",
+      "cleaner",
+      "compatdata",
+      "compatibility",
+      "data",
+      "disk",
+      "other",
+      "shader",
+      "storage",
+      "utility"
+    ],
+    "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Storage%20Cleaner-9880dcffdd7e9f7db4b7016aec1b6553ffcb1614da3abcb7d608aa1e9d6fb6d6.png",
+    "created": "2023-03-27T22:13:58Z",
+    "updated": "2024-10-22T18:43:44Z",
+    "downloads": 471895,
+    "versions": [
+      {
+        "name": "1.4.0",
+        "hash": "1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591.zip",
+        "created": "2024-10-22T18:43:44Z",
+        "downloads": 306603
+      },
+      {
+        "name": "1.3.1",
+        "hash": "610b3b8ce7504e715719e359436113aff90ed470894d8fc122ef69ded89cb0fd",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/610b3b8ce7504e715719e359436113aff90ed470894d8fc122ef69ded89cb0fd.zip",
+        "created": "2024-02-15T04:22:59Z",
+        "downloads": 140794
+      },
+      {
+        "name": "1.3.0-1",
+        "hash": "d8f20ed7bd2728e7923145cb2b34da9408239d7140209f358dc2b425f3e0ed29",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d8f20ed7bd2728e7923145cb2b34da9408239d7140209f358dc2b425f3e0ed29.zip",
+        "created": "2024-01-20T03:58:47Z",
+        "downloads": 9768
+      },
+      {
+        "name": "1.3.0",
+        "hash": "275896e6e607654771e430726b59bac7e881a1ff8c1b2aab43cf73841148f4aa",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/275896e6e607654771e430726b59bac7e881a1ff8c1b2aab43cf73841148f4aa.zip",
+        "created": "2023-05-19T23:37:27Z",
+        "downloads": 14708
+      },
+      {
+        "name": "1.2.0-1",
+        "hash": "2d08e2247caa595a70b5224a2d80d40e0e3e6395bf88d7257a29236f3e247601",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2d08e2247caa595a70b5224a2d80d40e0e3e6395bf88d7257a29236f3e247601.zip",
+        "created": "2023-05-15T18:19:46Z",
+        "downloads": 6
+      },
+      {
+        "name": "1.2.0",
+        "hash": "b921ae26fb343eeebbfc415bf7ad3a007cee27ac6457f37c48d0b872c14540d4",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b921ae26fb343eeebbfc415bf7ad3a007cee27ac6457f37c48d0b872c14540d4.zip",
+        "created": "2023-04-10T23:55:47Z",
+        "downloads": 8
+      },
+      {
+        "name": "1.1.0",
+        "hash": "3a36b8d56ead80171d6770fabad70cc6a39fff7ab848271318d5939db4f09438",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3a36b8d56ead80171d6770fabad70cc6a39fff7ab848271318d5939db4f09438.zip",
+        "created": "2023-04-05T22:20:37Z",
+        "downloads": 3
+      },
+      {
+        "name": "1.0.1",
+        "hash": "9f51e790d25880353fb614fbca60e0637af7245c927c43610ff2e8e60b397b6f",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9f51e790d25880353fb614fbca60e0637af7245c927c43610ff2e8e60b397b6f.zip",
+        "created": "2023-04-04T19:16:03Z",
+        "downloads": 2
+      },
+      {
+        "name": "1.0.0",
+        "hash": "6c3806b8ee7f445c8bba829c67e68aedfd6ae7978748fe7c55de17a68871e35e",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/6c3806b8ee7f445c8bba829c67e68aedfd6ae7978748fe7c55de17a68871e35e.zip",
+        "created": "2023-03-27T22:13:58Z",
+        "downloads": 3
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "CSS Loader",
+    "author": "DeckThemes",
+    "description": "Dynamically loads themes developed with CSS into the Steam UI. For more information, visit deckthemes.com.",
+    "tags": [
+      "style"
+    ],
+    "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CSS%20Loader-521e6e0b59bd89ba3632f15b7a1463cb96127a8a43449d487a4e49b1f1cbafe2.png",
+    "created": "2023-04-06T02:44:54Z",
+    "updated": "2026-10-19T23:43:49Z",
+    "downloads": 1708935,
+    "versions": [
+      {
+        "name": "2.1.3",
+        "hash": "99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231.zip",
+        "created": "2026-10-19T23:43:49Z",
+        "downloads": 60446
+      },
+      {
+        "name": "2.1.2",
+        "hash": "1a1e8f4dded8494febe56df16429ef5bba1e5b8feb3fd989d5808fbef0d71350",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1a1e8f4dded8494febe56df16429ef5bba1e5b8feb3fd989d5808fbef0d71350.zip",
+        "created": "2024-07-06T11:37:37Z",
+        "downloads": 1162396
+      },
+      {
+        "name": "2.1.1",
+        "hash": "9f83a4c8a95c1e71a56dd375d4ab137d1e2ed9f0e037dbf39a81fa31b65070a4",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9f83a4c8a95c1e71a56dd375d4ab137d1e2ed9f0e037dbf39a81fa31b65070a4.zip",
+        "created": "2024-04-19T09:21:43Z",
+        "downloads": 216734
+      },
+      {
+        "name": "2.1.0",
+        "hash": "188d67cdb5d4f407d6ed000c50592be2377af927f67925bc5e41b20b22c001dd",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/188d67cdb5d4f407d6ed000c50592be2377af927f67925bc5e41b20b22c001dd.zip",
+        "created": "2024-03-17T01:02:51Z",
+        "downloads": 111099
+      },
+      {
+        "name": "2.0.6",
+        "hash": "929368a371a8e659940be114f55a7add327383f3c332eeedb4b1dd6a9a9295af",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/929368a371a8e659940be114f55a7add327383f3c332eeedb4b1dd6a9a9295af.zip",
+        "created": "2024-02-27T10:29:40Z",
+        "downloads": 82037
+      },
+      {
+        "name": "2.0.5",
+        "hash": "d960eec8f6154718d7df160bff145a9e529f438ef53038825d0c231f70816ceb",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d960eec8f6154718d7df160bff145a9e529f438ef53038825d0c231f70816ceb.zip",
+        "created": "2024-01-20T22:06:06Z",
+        "downloads": 36352
+      },
+      {
+        "name": "2.0.3-1",
+        "hash": "7148aa61cf169556ce956296cd7bef6a8c740ca9c8b05b63349381f5bcd4da6a",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7148aa61cf169556ce956296cd7bef6a8c740ca9c8b05b63349381f5bcd4da6a.zip",
+        "created": "2024-01-20T03:58:28Z",
+        "downloads": 934
+      },
+      {
+        "name": "2.0.3",
+        "hash": "9c2a95295283c4c3f6131c62653a6dedf8ebf48087aaf2de8d2f50732a9388f2",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9c2a95295283c4c3f6131c62653a6dedf8ebf48087aaf2de8d2f50732a9388f2.zip",
+        "created": "2024-01-19T03:37:12Z",
+        "downloads": 1122
+      },
+      {
+        "name": "2.0.2",
+        "hash": "1565104318aeb15dce9605a8f42a7242afdac48bfd2b363ba6b8614ad777be34",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1565104318aeb15dce9605a8f42a7242afdac48bfd2b363ba6b8614ad777be34.zip",
+        "created": "2023-12-01T13:14:59Z",
+        "downloads": 37038
+      },
+      {
+        "name": "2.0.1",
+        "hash": "4f7a60b977ddf3fce2e5f506171629655b1c7babbf115a9e36f507fdc3971d8a",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4f7a60b977ddf3fce2e5f506171629655b1c7babbf115a9e36f507fdc3971d8a.zip",
+        "created": "2023-09-30T18:41:10Z",
+        "downloads": 501
+      },
+      {
+        "name": "2.0.0",
+        "hash": "074316ea7040149b8965c86a389dfe6c8519544dc69834776144dd407a14aa95",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/074316ea7040149b8965c86a389dfe6c8519544dc69834776144dd407a14aa95.zip",
+        "created": "2023-09-23T14:07:06Z",
+        "downloads": 86
+      },
+      {
+        "name": "1.8.0",
+        "hash": "4a6c8b0eaafa47568d40c4ade8cc4853e94d75302c25ce09434f38ea02797f5b",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4a6c8b0eaafa47568d40c4ade8cc4853e94d75302c25ce09434f38ea02797f5b.zip",
+        "created": "2023-07-30T20:44:47Z",
+        "downloads": 46
+      },
+      {
+        "name": "1.7.1",
+        "hash": "902c72d2ae46171f71f2f123ee524f639709c82cf53b85a49b4d2fcccd2d733e",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/902c72d2ae46171f71f2f123ee524f639709c82cf53b85a49b4d2fcccd2d733e.zip",
+        "created": "2023-06-27T18:51:48Z",
+        "downloads": 5
+      },
+      {
+        "name": "1.6.1",
+        "hash": "0408b61432061293e08f57f8fb537ea1c6f0d5b2c08fa64aecc79bb4f5db6d23",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0408b61432061293e08f57f8fb537ea1c6f0d5b2c08fa64aecc79bb4f5db6d23.zip",
+        "created": "2023-05-11T23:34:04Z",
+        "downloads": 14
+      },
+      {
+        "name": "1.6.0",
+        "hash": "0543c6419babc52f6f3492c7df5beb2e00ee954c836421fd52b41d3384647249",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0543c6419babc52f6f3492c7df5beb2e00ee954c836421fd52b41d3384647249.zip",
+        "created": "2023-05-07T14:57:05Z",
+        "downloads": 9
+      },
+      {
+        "name": "1.5.3",
+        "hash": "ce4783e5f5354031eaea098b70a70587b8f7e648dc91c7e6932ea740f36f5ecb",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ce4783e5f5354031eaea098b70a70587b8f7e648dc91c7e6932ea740f36f5ecb.zip",
+        "created": "2023-04-09T23:07:36Z",
+        "downloads": 4
+      },
+      {
+        "name": "1.5.2",
+        "hash": "2298978287d6da17ac58a8d532a3c0fbdcea7c5a78cba696f2fec1ec301355a6",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2298978287d6da17ac58a8d532a3c0fbdcea7c5a78cba696f2fec1ec301355a6.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 7
+      },
+      {
+        "name": "1.5.0",
+        "hash": "1c2fb6d6db6059c79d3b5874278657a3265067b8fa7271ae47b6eae169b758d5",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1c2fb6d6db6059c79d3b5874278657a3265067b8fa7271ae47b6eae169b758d5.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 4
+      },
+      {
+        "name": "1.4.1",
+        "hash": "b2e63bef7454d2e2caa91644a975aaf8f7a0708cb326ce9c7e0bd508ea7d4757",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b2e63bef7454d2e2caa91644a975aaf8f7a0708cb326ce9c7e0bd508ea7d4757.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 4
+      },
+      {
+        "name": "1.4.0",
+        "hash": "26bfb4896e093690fdf70de1eb2f2f1c4fb51218ed1761a53a7af4a34d5ad648",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/26bfb4896e093690fdf70de1eb2f2f1c4fb51218ed1761a53a7af4a34d5ad648.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 17
+      },
+      {
+        "name": "1.3.2",
+        "hash": "8c37a0ab9852e2beba62473b0dcae6d54be802dff2b25a495613be295c25e491",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/8c37a0ab9852e2beba62473b0dcae6d54be802dff2b25a495613be295c25e491.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 7
+      },
+      {
+        "name": "1.3.1",
+        "hash": "8e350218aecc407cbe20a93abef7198db7ad004b1af3e4a333f37be48205dabe",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/8e350218aecc407cbe20a93abef7198db7ad004b1af3e4a333f37be48205dabe.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 7
+      },
+      {
+        "name": "1.3.0",
+        "hash": "535f3c719ca1169f42a991189a944bc47649e7363883e9688f3c28ddbe2e565f",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/535f3c719ca1169f42a991189a944bc47649e7363883e9688f3c28ddbe2e565f.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 7
+      },
+      {
+        "name": "1.2.1",
+        "hash": "92c7f5381a8ba96f8101d435166882ada8fbba74e2780de96c82159084cb94dc",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/92c7f5381a8ba96f8101d435166882ada8fbba74e2780de96c82159084cb94dc.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 2
+      },
+      {
+        "name": "1.2.0",
+        "hash": "8c92297a19a041ebdd4ab0390297c36e4e1231c89942046509824e9d217bd149",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/8c92297a19a041ebdd4ab0390297c36e4e1231c89942046509824e9d217bd149.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 3
+      },
+      {
+        "name": "1.1.1",
+        "hash": "30c36d41eb5874533b438dbfed514998a6f7a01f08930995cae8c356895848bf",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/30c36d41eb5874533b438dbfed514998a6f7a01f08930995cae8c356895848bf.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 6
+      },
+      {
+        "name": "1.1.0",
+        "hash": "266498f4bf15506cbd9535631ee063e6cdb88b96ac455262da9370729a5a5a1f",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/266498f4bf15506cbd9535631ee063e6cdb88b96ac455262da9370729a5a5a1f.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 0
+      },
+      {
+        "name": "1.0.0",
+        "hash": "10a4ee4accb0a667379efdb5890a3eefd92167368dd8829e5efb7c9e90662c41",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/10a4ee4accb0a667379efdb5890a3eefd92167368dd8829e5efb7c9e90662c41.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 14
+      },
+      {
+        "name": "0.2.0",
+        "hash": "ba70e00657372901b7f38781dc1dece4d66b5659c9a405c983c3df6c04ab2912",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ba70e00657372901b7f38781dc1dece4d66b5659c9a405c983c3df6c04ab2912.zip",
+        "created": "2023-04-06T02:44:54Z",
+        "downloads": 34
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Pause Games",
+    "author": "popsUlfr & wynn1212 & AkazaRenn",
+    "description": "Pause/Resume games to redirect resources and even play/stop apps that don't natively have an immediate option to do so.",
+    "tags": [
+      "pause",
+      "play",
+      "quick-resume",
+      "resume",
+      "sigcont",
+      "sigstop",
+      "sleep",
+      "stop",
+      "suspend"
+    ],
+    "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Pause%20Games-14da87b69a6682d5cee6644f03daa6e4b13655ef96061f097d963ac84a5ef9af.jpg",
+    "created": "2022-08-17T20:32:47Z",
+    "updated": "2026-10-20T15:04:35Z",
+    "downloads": 3477,
+    "versions": [
+      {
+        "name": "1.0.3",
+        "hash": "4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62.zip",
+        "created": "2026-10-20T15:04:35Z",
+        "downloads": 3466
+      },
+      {
+        "name": "1.0.2",
+        "hash": "68aa705107ceec43a50882e53d6dedc86cf4d9889c87a83279089c73b9de3c4f",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/68aa705107ceec43a50882e53d6dedc86cf4d9889c87a83279089c73b9de3c4f.zip",
+        "created": "2026-09-02T05:19:14Z",
+        "downloads": 3
+      },
+      {
+        "name": "1.0.1",
+        "hash": "4816c0fd33e71fcea82dbdcf2d300f949f4f3a6ba6a179ce8c7aefff64115715",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4816c0fd33e71fcea82dbdcf2d300f949f4f3a6ba6a179ce8c7aefff64115715.zip",
+        "created": "2025-10-13T23:23:53Z",
+        "downloads": 8
+      },
+      {
+        "name": "1.0.0",
+        "hash": "b704ef5eb477415eeaab90c7e1d4cda524b061be211e8ec4885a60b995fd5503",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b704ef5eb477415eeaab90c7e1d4cda524b061be211e8ec4885a60b995fd5503.zip",
+        "created": "2025-01-13T22:44:43Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.4.3",
+        "hash": "1158256926dcd00191225ba005f363d071b750607294e26b4faecba4da6dedd5",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1158256926dcd00191225ba005f363d071b750607294e26b4faecba4da6dedd5.zip",
+        "created": "2024-05-15T16:46:42Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.4.2-1",
+        "hash": "f353d8494d7f571fa99bc35a9aa05d2799c55cc391f8e060d69bc0fca7372fd9",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/f353d8494d7f571fa99bc35a9aa05d2799c55cc391f8e060d69bc0fca7372fd9.zip",
+        "created": "2023-05-15T18:58:45Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.4.2",
+        "hash": "f7bd98986e04c3a437d3e0912cc5df5b9d1134ab33a65fc1b85cb44f34e0011c",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/f7bd98986e04c3a437d3e0912cc5df5b9d1134ab33a65fc1b85cb44f34e0011c.zip",
+        "created": "2023-03-06T21:59:06Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.4.1",
+        "hash": "0f46bd81d6466e8abaf529c0403bb4945585299cd39b112a4bcfac38c4a60a8a",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0f46bd81d6466e8abaf529c0403bb4945585299cd39b112a4bcfac38c4a60a8a.zip",
+        "created": "2023-01-23T20:13:53Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.3.1",
+        "hash": "d23bb5281608971264e526da62c221002ad8070b53ccd5952017f712fb81d7a9",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d23bb5281608971264e526da62c221002ad8070b53ccd5952017f712fb81d7a9.zip",
+        "created": "2022-12-20T18:55:10Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.2.0",
+        "hash": "4410cbc502f999d4bcf66c2480036f13e278289632aa51624a9e9b4b7ed55ec6",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4410cbc502f999d4bcf66c2480036f13e278289632aa51624a9e9b4b7ed55ec6.zip",
+        "created": "2022-09-13T21:56:47Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.1.2",
+        "hash": "2d9c8afa2857bc4ad1c69840c0c51216a60d85f5d15e86cfd010faf5dee8e37d",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2d9c8afa2857bc4ad1c69840c0c51216a60d85f5d15e86cfd010faf5dee8e37d.zip",
+        "created": "2022-08-18T17:39:05Z",
+        "downloads": 0
+      },
+      {
+        "name": "0.1.0",
+        "hash": "685e9649363f27f555379402392e3544879f1a29c48454118015513f08071960",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/685e9649363f27f555379402392e3544879f1a29c48454118015513f08071960.zip",
+        "created": "2022-08-17T20:32:47Z",
+        "downloads": 0
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Decky Terminal",
+    "author": "Alex4386",
+    "description": "Your terminal is going places. The decky plugin that adds terminal emulator plugin for \"game mode\"",
+    "tags": [
+      "terminal"
+    ],
+    "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Terminal.png",
+    "created": "2023-08-17T21:45:54Z",
+    "updated": "2025-07-02T13:58:39Z",
+    "downloads": 43504,
+    "versions": [
+      {
+        "name": "0.5.3",
+        "hash": "7bd8765ca57663a24178b05687acb52c3723518ac9eac1c14419a87904c0a872",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7bd8765ca57663a24178b05687acb52c3723518ac9eac1c14419a87904c0a872.zip",
+        "created": "2025-07-02T13:58:39Z",
+        "downloads": 16227
+      },
+      {
+        "name": "0.5.2",
+        "hash": "e2bde749dbc736b751aa2acaeeb35438c56a38dfb5cc5307f33718d469e0d289",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/e2bde749dbc736b751aa2acaeeb35438c56a38dfb5cc5307f33718d469e0d289.zip",
+        "created": "2025-06-01T15:20:01Z",
+        "downloads": 1171
+      },
+      {
+        "name": "0.4.1",
+        "hash": "2e959bf8593ad684390e2a73c43691fe75cd5f1614f022c3cad4f5109840170b",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2e959bf8593ad684390e2a73c43691fe75cd5f1614f022c3cad4f5109840170b.zip",
+        "created": "2024-04-19T18:39:25Z",
+        "downloads": 20280
+      },
+      {
+        "name": "0.3.0-1",
+        "hash": "081bf3ebefbd65bd04a30cdf3f6fb177d94ccf21aa0ce6a37227dd1627c0e13b",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/081bf3ebefbd65bd04a30cdf3f6fb177d94ccf21aa0ce6a37227dd1627c0e13b.zip",
+        "created": "2024-01-20T03:58:27Z",
+        "downloads": 4022
+      },
+      {
+        "name": "0.3.0",
+        "hash": "d29907ceca64d86cc9aba8ef251be322cb1362635749bb5369b13f4ee831cc71",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d29907ceca64d86cc9aba8ef251be322cb1362635749bb5369b13f4ee831cc71.zip",
+        "created": "2023-09-18T13:18:04Z",
+        "downloads": 1800
+      },
+      {
+        "name": "0.2.5",
+        "hash": "523df7bdf056fff33d58b68757a7077e4359e6845a218e4af8df6fbac5410d9b",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/523df7bdf056fff33d58b68757a7077e4359e6845a218e4af8df6fbac5410d9b.zip",
+        "created": "2023-08-29T06:20:23Z",
+        "downloads": 2
+      },
+      {
+        "name": "0.1.2",
+        "hash": "4ced2efbe564a56acdbbca4cb7d23070b70633abb96361e88ad4bdbdacee8f30",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4ced2efbe564a56acdbbca4cb7d23070b70633abb96361e88ad4bdbdacee8f30.zip",
+        "created": "2023-08-17T21:45:54Z",
+        "downloads": 2
       }
     ]
   },
   {
     "id": 9,
-    "name": "FSR4 Injector",
-    "author": "Rayek",
-    "description": "AMD's official FSR 4.1 in FSR 3.1+ games on RDNA 3.5 handhelds under Proton: one switch per game, clean rollback.",
+    "name": "SteamGridDB",
+    "author": "SteamGridDB",
+    "description": "Customize your library with user-submitted images or local files, and other style tweaks like square capsules, uniform sizing, and more!",
     "tags": [
-      "graphics",
-      "fsr4",
-      "upscaling",
-      "fidelityfx",
-      "performance"
+      "artwork",
+      "sgdb"
     ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/FSR4Injector.png",
-    "created": "2026-10-25T02:14:06Z",
-    "updated": "2026-12-08T19:25:24Z",
-    "downloads": 6469,
+    "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SteamGridDB-1a938447c46d3d7816c87181c20b96ca438840cbdbb556c13c37cf1f923b3512.png",
+    "created": "2026-12-18T09:00:21Z",
+    "updated": "2026-12-18T09:00:21Z",
+    "downloads": 325,
     "versions": [
       {
-        "name": "1.4.0",
-        "hash": "fba055eecbd68183e409f519c3f36baa8d25969df246214582c8629aed597e3e",
-        "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.4.0/FSR4Injector-1.4.0.zip",
-        "created": "2026-12-08T19:25:24Z",
-        "downloads": 976
-      },
-      {
-        "name": "1.3.0",
-        "hash": "5cb6e191de3b62ef0bc9e4d85a8f6123d0f7d0ad8cc41f056256d625a8c19240",
-        "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.3.0/FSR4Injector-1.3.0.zip",
-        "created": "2026-12-04T09:57:08Z",
-        "downloads": 880
-      },
-      {
-        "name": "1.2.1",
-        "hash": "e423b1bc0c910ece6c72762f25ebe18a57a9d09a39efaf78e1b68acc2734e751",
-        "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.2.1/FSR4Injector-1.2.1.zip",
-        "created": "2026-11-05T22:30:32Z",
-        "downloads": 2908
-      },
-      {
-        "name": "1.2.0",
-        "hash": "4b5fa3d000ef7d472b7447f5116bb611faa934a7fdf6c2cafb15070c41afbaa8",
-        "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.2.0/FSR4Injector-1.2.0.zip",
-        "created": "2026-11-03T13:59:35Z",
-        "downloads": 412
-      },
-      {
-        "name": "1.1.0",
-        "hash": "e66c03620b91d7a56968a090219a28b8a3fd63796470ef774159f9097149c2a7",
-        "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.1.0/FSR4Injector-1.1.0.zip",
-        "created": "2026-10-30T16:23:07Z",
-        "downloads": 659
-      },
-      {
-        "name": "1.0.0",
-        "hash": "827f4e1d3969b261cbc0c883eb31aeab759fa34c3de0b84dbef2977581ef7e76",
-        "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.0.0/FSR4Injector-1.0.0.zip",
-        "created": "2026-10-25T02:14:06Z",
-        "downloads": 634
-      }
-    ]
-  },
-  {
-    "id": 10,
-    "name": "DeckyLS",
-    "author": "Rayek",
-    "description": "Lossless Scaling frame generation (lsfg-vk 2.0) per game from one menu: changes applied live, no launch options.",
-    "tags": [
-      "graphics",
-      "framegen",
-      "frame-generation",
-      "fps",
-      "performance"
-    ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyLS.png",
-    "created": "2026-10-30T19:48:37Z",
-    "updated": "2026-12-08T20:06:08Z",
-    "downloads": 747,
-    "versions": [
-      {
-        "name": "1.1.0",
-        "hash": "b7e11553f10220f736af3f982592f87fc25a536bef2f827954ade9f7df198f55",
-        "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.1.0/DeckyLS-1.1.0.zip",
-        "created": "2026-12-08T20:06:08Z",
-        "downloads": 117
-      },
-      {
-        "name": "1.0.1",
-        "hash": "b181c7bfcd0e3a231dca2225caaa0ccfe889558c535cdbfb0ac244b12300abf6",
-        "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.0.1/DeckyLS-1.0.1.zip",
-        "created": "2026-10-31T20:26:47Z",
-        "downloads": 610
-      },
-      {
-        "name": "1.0.0",
-        "hash": "d67152302784eaf8892612d7a55314a2c2b03c32d0253ea6c626ea327f43ee6c",
-        "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.0.0/DeckyLS-1.0.0.zip",
-        "created": "2026-10-30T19:48:37Z",
-        "downloads": 20
-      }
-    ]
-  },
-  {
-    "id": 11,
-    "name": "DeckyReshade",
-    "author": "Rayek",
-    "description": "Per-game ReShade for Steam and non-Steam games under Proton, with AutoHDR, RenoDX HDR mods, shader packages and automatic updates.",
-    "tags": [
-      "graphics",
-      "filters",
-      "effects",
-      "post-processing"
-    ],
-    "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyReshade.png",
-    "created": "2026-11-03T18:08:05Z",
-    "updated": "2026-12-08T19:55:36Z",
-    "downloads": 490,
-    "versions": [
-      {
-        "name": "1.1.0",
-        "hash": "2e4fd9301a4cffbbc7225ff19c920982f8bfd3d9c01232d0f8acca5d999aa033",
-        "artifact": "https://github.com/Rayekkk/DeckyReshade/releases/download/1.1.0/DeckyReshade-1.1.0.zip",
-        "created": "2026-12-08T19:55:36Z",
-        "downloads": 91
-      },
-      {
-        "name": "1.0.0",
-        "hash": "139d2a2b7da114033644278aff4bb49f027b3b562d3bfed8355521ca29ebade5",
-        "artifact": "https://github.com/Rayekkk/DeckyReshade/releases/download/1.0.0/DeckyReshade-1.0.0.zip",
-        "created": "2026-11-03T18:08:05Z",
-        "downloads": 399
+        "name": "1.9.0-2560f68",
+        "hash": "3ae09be67799547ef8d7f56abea52cabbb3bedbd4c4358da47bee838897ff5e5",
+        "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3ae09be67799547ef8d7f56abea52cabbb3bedbd4c4358da47bee838897ff5e5.zip",
+        "created": "2026-12-18T09:00:21Z",
+        "downloads": 325
       }
     ]
   }

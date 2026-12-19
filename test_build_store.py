@@ -154,28 +154,31 @@ class StorePluginTest(unittest.TestCase):
 
 
 class GithubPluginTest(unittest.TestCase):
-    def test_launch_options_selects_standard_zip_and_newest_numeric_version(self):
+    def test_launch_options_selects_with_store_and_skips_standard_only_releases(self):
         metadata = {"name": "Launch Options", "author": "Wurielle", "publish": {}}
         releases = [
             {"tag_name": "v1.9.3", "published_at": "2026-12-18T19:04:04Z", "draft": False, "prerelease": False,
-             "assets": [asset("decky-launch-options.zip", "1.9.3", "old")]},
+             "assets": [asset("decky-launch-options.zip", "1.9.3", "standard-only")]},
             {"tag_name": "v1.18.2", "published_at": "2026-12-02T09:53:03Z", "draft": False, "prerelease": False,
-             "assets": [asset("decky-launch-options-with-store.zip", "1.18.2", "recipes"),
-                        asset("decky-launch-options.zip", "1.18.2", "new")]},
+             "assets": [asset("decky-launch-options-with-store.zip", "1.18.2", "with-store"),
+                        asset("decky-launch-options.zip", "1.18.2", "standard")]},
+            {"tag_name": "v1.17.0", "published_at": "2026-11-15T19:14:56Z", "draft": False, "prerelease": False,
+             "assets": [asset("decky-launch-options-with-store.zip", "1.17.0", "older-with-store")]},
         ]
 
         def fake_gh(path):
             return github_content(json.dumps(metadata)) if "/contents/" in path else releases
 
         config = {"id": 3, "type": "github", "owner": "Wurielle",
-                  "repo": "decky-launch-options", "asset": "decky-launch-options.zip"}
+                  "repo": "decky-launch-options", "asset": "decky-launch-options-with-store.zip"}
         stats = {"cache": 0, "digest": 0, "download": 0}
         with patch.object(build_store, "gh_json", side_effect=fake_gh):
             plugin = build_store.github_plugin(config, {}, stats)
         self.assertEqual(plugin["name"], "Launch Options")
-        self.assertEqual(plugin["versions"][0]["name"], "1.18.2")
-        self.assertEqual(plugin["versions"][0]["hash"], "new")
-        self.assertNotIn("with-store", plugin["versions"][0]["artifact"])
+        self.assertEqual([v["name"] for v in plugin["versions"]], ["1.18.2", "1.17.0"])
+        self.assertEqual(plugin["versions"][0]["hash"], "with-store")
+        for version in plugin["versions"]:
+            self.assertIn("with-store", version["artifact"])
         self.assertEqual(stats["digest"], 2)
 
     def test_mako_ignores_renderer_releases_and_uses_nested_plugin_json(self):
@@ -202,6 +205,31 @@ class GithubPluginTest(unittest.TestCase):
         self.assertEqual([v["name"] for v in plugin["versions"]], ["5.8.0"])
         self.assertEqual(plugin["versions"][0]["hash"], "plugin")
         self.assertIn("contents/plugin/plugin.json?ref=main", paths[0])
+
+    def test_remove_decky_warnings_uses_constant_asset_and_metadata_overrides(self):
+        metadata = {"name": "Remove Decky Warnings", "author": "JD", "flags": [], "api_version": 1}
+        releases = [
+            {"tag_name": "v1.0.2", "published_at": "2026-11-13T02:17:33Z", "draft": False, "prerelease": False,
+             "assets": [asset("Remove-Decky-Warnings.zip", "1.0.2", "new")]},
+            {"tag_name": "v1.0.1", "published_at": "2026-11-12T09:53:56Z", "draft": False, "prerelease": False,
+             "assets": [asset("Remove-Decky-Warnings.zip", "1.0.1", "old")]},
+        ]
+
+        def fake_gh(path):
+            return github_content(json.dumps(metadata)) if "/contents/" in path else releases
+
+        config = {"id": 10, "type": "github", "owner": "JDLKMR", "repo": "Remove-Decky-Warnings",
+                  "asset": "Remove-Decky-Warnings.zip", "description": "Warning removal",
+                  "tags": ["utilities", "decky"]}
+        stats = {"cache": 0, "digest": 0, "download": 0}
+        with patch.object(build_store, "gh_json", side_effect=fake_gh):
+            plugin = build_store.github_plugin(config, {}, stats)
+        self.assertEqual(plugin["name"], "Remove Decky Warnings")
+        self.assertEqual(plugin["description"], "Warning removal")
+        self.assertEqual(plugin["tags"], ["utilities", "decky"])
+        self.assertEqual(plugin["image_url"], "")
+        self.assertEqual([v["name"] for v in plugin["versions"]], ["1.0.2", "1.0.1"])
+        self.assertEqual(plugin["versions"][0]["hash"], "new")
 
 
 class ChangesTest(unittest.TestCase):
@@ -238,10 +266,15 @@ class ConfigTest(unittest.TestCase):
             worker = handle.read()
         build_store.validate_config(config)
         self.assertIn(config["pages_url"], worker)
-        self.assertEqual(len(config["plugins"]), 9)
+        self.assertEqual(len(config["plugins"]), 10)
         steamgriddb = next(p for p in config["plugins"] if p.get("name") == "SteamGridDB")
         self.assertEqual(steamgriddb["source"], "testing")
         self.assertEqual(steamgriddb["version"], "1.9.0-2560f68")
+        launch = next(p for p in config["plugins"] if p.get("repo") == "decky-launch-options")
+        self.assertEqual(launch["asset"], "decky-launch-options-with-store.zip")
+        remove = next(p for p in config["plugins"] if p.get("repo") == "Remove-Decky-Warnings")
+        self.assertEqual(remove["id"], 10)
+        self.assertEqual(remove["asset"], "Remove-Decky-Warnings.zip")
 
 
 if __name__ == "__main__":

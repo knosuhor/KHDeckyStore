@@ -26,7 +26,7 @@
       "type": "github",
       "owner": "Wurielle",
       "repo": "decky-launch-options",
-      "asset": "decky-launch-options.zip"
+      "asset": "decky-launch-options-with-store.zip"
     },
     {
       "id": 4,
@@ -67,6 +67,15 @@
       "source": "testing",
       "name": "SteamGridDB",
       "version": "1.9.0-2560f68"
+    },
+    {
+      "id": 10,
+      "type": "github",
+      "owner": "JDLKMR",
+      "repo": "Remove-Decky-Warnings",
+      "asset": "Remove-Decky-Warnings.zip",
+      "description": "Removes Decky Loader's third-party plugin install warning and custom plugin store warning.",
+      "tags": ["utilities", "decky", "warnings"]
     }
   ]
 }

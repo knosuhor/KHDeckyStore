@@ -19,105 +19,105 @@
     "image_url": "https://raw.githubusercontent.com/knosuhor/KHDeckyStore/main/assets/LegionGo2Companion.png",
     "created": "2026-09-06T21:38:26Z",
     "updated": "2026-12-08T21:25:05Z",
-    "downloads": 4843,
+    "downloads": 4861,
     "versions": [
       {
         "name": "2.5.0",
         "hash": "e8c1790e70fdcd972abb924ef9c7e2e68198d9793fcebcf0bb281f6196f12797",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.5.0/LegionGo2Companion-2.5.0.zip",
         "created": "2026-12-08T21:25:05Z",
-        "downloads": 411
+        "downloads": 416
       },
       {
         "name": "2.4.2",
         "hash": "5d88731f0a7eb857e7676a4594a9995d69c5d02904d6b67ce2805775e03dafc5",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.2/LegionGo2Companion-2.4.2.zip",
         "created": "2026-11-12T08:31:23Z",
-        "downloads": 981
+        "downloads": 982
       },
       {
         "name": "2.4.1",
         "hash": "3cbed2ec9481a037ed86d97b609cabe479ae47e71cfe07bdda4f1bc7a310a269",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.1/LegionGo2Companion-2.4.1.zip",
         "created": "2026-11-03T18:38:24Z",
-        "downloads": 424
+        "downloads": 425
       },
       {
         "name": "2.4.0",
         "hash": "b6687593a815db1f28e5611f604a89099b84c0f045d6028b1e9f69ed805f3215",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.0/LegionGo2Companion-2.4.0.zip",
         "created": "2026-10-26T15:11:12Z",
-        "downloads": 548
+        "downloads": 549
       },
       {
         "name": "2.3.0",
         "hash": "08cf606d7ced0bd9f51ec67cfd28b716d282325d1d7ab0efd4c58df9274e2d4c",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.3.0/LegionGo2Companion-2.3.0.zip",
         "created": "2026-10-22T14:16:25Z",
-        "downloads": 280
+        "downloads": 281
       },
       {
         "name": "2.2.1",
         "hash": "6a4a996476bbc67496c6918612b994d4c887219abd59df540180b38a4a226f1b",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.2.1/LegionGo2Companion-2.2.1.zip",
         "created": "2026-10-19T22:08:00Z",
-        "downloads": 230
+        "downloads": 231
       },
       {
         "name": "2.2.0",
         "hash": "95ab39925f6a2866557ec02a0270dfd962cf6eb3d45005af7429e1f109bcca89",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.2.0/LegionGo2Companion-2.2.0.zip",
         "created": "2026-10-18T19:50:06Z",
-        "downloads": 201
+        "downloads": 202
       },
       {
         "name": "2.1.0",
         "hash": "c0e96b7208f749e2ace94f3c4174e590649c2b6f57abf752fddef92089ce60d1",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.1.0/LegionGo2Companion-2.1.0.zip",
         "created": "2026-10-11T18:41:56Z",
-        "downloads": 344
+        "downloads": 345
       },
       {
         "name": "2.0.0",
         "hash": "a50ff243726039643a86c866b0d0cb095e4c2e8978af131e31070fbb8df674a1",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.0.0/LegionGo2Companion-2.0.0.zip",
         "created": "2026-10-10T20:47:26Z",
-        "downloads": 195
+        "downloads": 196
       },
       {
         "name": "1.0.4",
         "hash": "266e7714c1483b24c799d634aec655559c558322da859003aab5db4bfe3aef82",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.4/LegionGo2Companion-1.0.4.zip",
         "created": "2026-09-23T21:47:04Z",
-        "downloads": 326
+        "downloads": 327
       },
       {
         "name": "1.0.3",
         "hash": "a6803d1d8e8f36b913214f56e6c7fa70d29362de0757436f03db6bdd6bd82bec",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.3/LegionGo2Companion-1.0.3.zip",
         "created": "2026-09-18T18:11:12Z",
-        "downloads": 232
+        "downloads": 233
       },
       {
         "name": "1.0.2",
         "hash": "8744b46c1b4404365c09337c25b9e41a6bbf748af31f01161331f71adb37ad83",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.2/LegionGo2Companion-1.0.2.zip",
         "created": "2026-09-14T15:55:19Z",
-        "downloads": 221
+        "downloads": 222
       },
       {
         "name": "1.0.1",
         "hash": "e6a0eadc31ff0f6657647653b31a2b76082a44d254d1f9cabf69c78eb9dcd4a7",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.1/LegionGo2Companion-1.0.1.zip",
         "created": "2026-09-09T14:04:47Z",
-        "downloads": 238
+        "downloads": 239
       },
       {
         "name": "1.0.0",
         "hash": "dff56d297c9b5f066bd13c1f55f611e9b6353bf6a0ccccb07bbc93db7a683b21",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/1.0.0/LegionGo2Companion-1.0.0.zip",
         "created": "2026-09-06T21:38:26Z",
-        "downloads": 212
+        "downloads": 213
       }
     ]
   },
@@ -136,14 +136,14 @@
     "image_url": "https://raw.githubusercontent.com/knosuhor/KHDeckyStore/main/assets/DeckyEQ.png",
     "created": "2026-09-07T19:52:39Z",
     "updated": "2026-12-08T20:23:26Z",
-    "downloads": 1143,
+    "downloads": 1145,
     "versions": [
       {
         "name": "1.2.0",
         "hash": "b9c0a2afb47d97a216b49a42af7c0cdba00666050a9ec9957c663feda8a627b8",
         "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.2.0/DeckyEQ-1.2.0.zip",
         "created": "2026-12-08T20:23:26Z",
-        "downloads": 191
+        "downloads": 193
       },
       {
         "name": "1.1.1",
@@ -178,205 +178,44 @@
       "quality of life"
     ],
     "image_url": "https://raw.githubusercontent.com/Wurielle/decky-launch-options/main/assets/screenshot.png",
-    "created": "2026-01-25T06:57:38Z",
-    "updated": "2026-12-18T19:04:04Z",
-    "downloads": 10144,
+    "created": "2026-11-15T19:14:56Z",
+    "updated": "2026-12-02T09:53:03Z",
+    "downloads": 97,
     "versions": [
       {
         "name": "1.18.2",
-        "hash": "ca9893fcf85a0abe552c2de82aa733a8a9f1176351bb1e3e0048c24c0d0915fc",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.2/decky-launch-options.zip",
+        "hash": "1672cc262a61d5bafa87cbca9f36e77acc295d266b2b0adff07356b0ad13126b",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.2/decky-launch-options-with-store.zip",
         "created": "2026-12-02T09:53:03Z",
-        "downloads": 376
+        "downloads": 40
       },
       {
         "name": "1.18.1",
-        "hash": "413939758cacf245bb2d96510f0cc8cb5d2a60eb9ead65f87f2028151db50861",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.1/decky-launch-options.zip",
+        "hash": "cb1aaa531eff957b7a33dce413d3e1dd9b0a03a1615e32cc95fd708732145cbb",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.1/decky-launch-options-with-store.zip",
         "created": "2026-11-22T13:47:03Z",
-        "downloads": 353
+        "downloads": 18
       },
       {
         "name": "1.18.0",
-        "hash": "00b8b80d866052de3f75c9bef8bd58e96fce5839c0d5c360db3d94e1abb762e7",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.0/decky-launch-options.zip",
+        "hash": "98f0ddcb4a5e344c88785bd8e34cd826eb0eea5d742130dd72102cfe39c1b978",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.18.0/decky-launch-options-with-store.zip",
         "created": "2026-11-22T10:04:30Z",
-        "downloads": 13
+        "downloads": 3
       },
       {
         "name": "1.17.1",
-        "hash": "28fbe54609d1b7657c790a3ec590a2d80f4ef7cffc83598304b63744f9348c26",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.1/decky-launch-options.zip",
+        "hash": "776dae853507a3cf55d8f33506b78f459175abb1ac7ec8c2ad2acd5b27441058",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.1/decky-launch-options-with-store.zip",
         "created": "2026-11-15T20:36:43Z",
-        "downloads": 307
+        "downloads": 22
       },
       {
         "name": "1.17.0",
-        "hash": "4a97a2d18b974f9720f37a88b4e679a00bb7f12b7ed7ccf3ce398a31725a0601",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.0/decky-launch-options.zip",
+        "hash": "ddb28752d6b839a6ee3fa1e79094be42e84b057ed78494329ca03398fbb299da",
+        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.17.0/decky-launch-options-with-store.zip",
         "created": "2026-11-15T19:14:56Z",
-        "downloads": 35
-      },
-      {
-        "name": "1.16.1",
-        "hash": "685a6cd500e7ff297e03684fd6776db9546ef3c2658e5cd686596d7f2e5edc9b",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.16.1/decky-launch-options.zip",
-        "created": "2026-09-10T12:26:06Z",
-        "downloads": 1687
-      },
-      {
-        "name": "1.16.0",
-        "hash": "e0379852dda3925e250d351b42dde372d86a02d4e5b59d861715d2ceb3771260",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.16.0/decky-launch-options.zip",
-        "created": "2026-09-09T21:54:56Z",
-        "downloads": 350
-      },
-      {
-        "name": "1.15.0",
-        "hash": "7d6d31cfc5ff235c46f5a1865ba7e67018126afed902b81d37c66e65413d22f2",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.15.0/decky-launch-options.zip",
-        "created": "2026-09-08T16:12:47Z",
-        "downloads": 350
-      },
-      {
-        "name": "1.14.0",
-        "hash": "377c1625de950b071e275e65c48e8c7869c7717de4a4878970fb74414e95a668",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.14.0/decky-launch-options.zip",
-        "created": "2026-08-01T08:27:08Z",
-        "downloads": 674
-      },
-      {
-        "name": "1.13.0",
-        "hash": "2130e3e6ffc9f45ee000380eeb8aae59a43067e68f38969c232334727dabf6f4",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.13.0/decky-launch-options.zip",
-        "created": "2026-07-19T16:24:29Z",
-        "downloads": 395
-      },
-      {
-        "name": "1.12.0",
-        "hash": "3537fbd4d8ef91a5666ab67da7d46e77c802b546a955285942b93aea65d937b7",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.12.0/decky-launch-options.zip",
-        "created": "2026-07-04T10:37:56Z",
-        "downloads": 379
-      },
-      {
-        "name": "1.11.0",
-        "hash": "9a858e0cbb339f9b00b61f671821539b5e5136d853af1d5bc70962c45ab20d2a",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.11.0/decky-launch-options.zip",
-        "created": "2026-07-01T22:23:50Z",
-        "downloads": 363
-      },
-      {
-        "name": "1.10.0",
-        "hash": "15b97fe5f951f29fb689c8a8e11ae0098be893f6769c589c2d85ceccb1adc76d",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.10.0/decky-launch-options.zip",
-        "created": "2026-06-28T12:03:10Z",
-        "downloads": 365
-      },
-      {
-        "name": "1.9.3",
-        "hash": "e3ee67535f86dcd0938ae02506c1c3597c590d32ce86234e5335d6477f0f0b89",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.3/decky-launch-options.zip",
-        "created": "2026-12-18T19:04:04Z",
-        "downloads": 36
-      },
-      {
-        "name": "1.9.2",
-        "hash": "df62033c96d5495077fd4aeb506fb6f208815e67dacd2f3754afffef03341d6c",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.2/decky-launch-options.zip",
-        "created": "2026-03-26T20:53:49Z",
-        "downloads": 106
-      },
-      {
-        "name": "1.9.1",
-        "hash": "e8d824c59e828096e4988e675065f2b7894a5ef8dff914d0d5a2a9021344b8d0",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.1/decky-launch-options.zip",
-        "created": "2026-03-26T06:51:43Z",
-        "downloads": 354
-      },
-      {
-        "name": "1.9.0",
-        "hash": "9830d4e98b1e379429d7826331cbf9468ff996c05ac2d0a7f01a81048d7bcf82",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.9.0/decky-launch-options.zip",
-        "created": "2026-03-16T06:11:50Z",
-        "downloads": 348
-      },
-      {
-        "name": "1.8.1",
-        "hash": "1749a877feaaffa6c7c779f8f2042641d186094151d75bde4db883b65b8b05b2",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.8.1/decky-launch-options.zip",
-        "created": "2026-03-01T07:49:01Z",
-        "downloads": 385
-      },
-      {
-        "name": "1.8.0",
-        "hash": "ee354ab71a4b3b076c4d426819fb6c4a72f7d2206d9a6a51b2bdee5f251680df",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.8.0/decky-launch-options.zip",
-        "created": "2026-02-15T12:00:03Z",
-        "downloads": 29
-      },
-      {
-        "name": "1.7.0",
-        "hash": "fbffbf9ee8a7950bb32980f4277c0ffd9a631fe186a520b6c4098c9b4d2225b4",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.7.0/decky-launch-options.zip",
-        "created": "2026-02-14T09:34:43Z",
-        "downloads": 364
-      },
-      {
-        "name": "1.6.0",
-        "hash": "9015e44795e2a92ef5101af3ec04a579a74442b9b54b1bdc1973c7c00570fbad",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.6.0/decky-launch-options.zip",
-        "created": "2026-02-12T06:35:41Z",
-        "downloads": 355
-      },
-      {
-        "name": "1.5.0",
-        "hash": "578f4403a79416257d9b90ab0c022fb595f8cf32986220c5ee8e36ada9acd39b",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.5.0/decky-launch-options.zip",
-        "created": "2026-02-07T10:03:30Z",
-        "downloads": 368
-      },
-      {
-        "name": "1.4.0",
-        "hash": "4fd2b2d36eb9008f3d5c3bf9ef3cebb5ab7d1ff652f569c8f0a43b56962a5cf5",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.4.0/decky-launch-options.zip",
-        "created": "2026-02-04T19:16:41Z",
-        "downloads": 359
-      },
-      {
-        "name": "1.3.0",
-        "hash": "10281962f0bf44b55b31bf0c069c9589bb1fd6af7938f9c6028b425c83697262",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.3.0/decky-launch-options.zip",
-        "created": "2026-02-01T22:22:52Z",
-        "downloads": 356
-      },
-      {
-        "name": "1.2.1",
-        "hash": "7774c842ab6a88891493cd35aeb5f4d6819482d6eaa0b4eeae7f0fc425965924",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.2.1/decky-launch-options.zip",
-        "created": "2026-01-31T19:50:57Z",
-        "downloads": 364
-      },
-      {
-        "name": "1.2.0",
-        "hash": "f08584d6723a4c65acda939cadb7edad1483b84f1449fbefc719b904b153ebdc",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.2.0/decky-launch-options.zip",
-        "created": "2026-01-31T15:10:40Z",
-        "downloads": 356
-      },
-      {
-        "name": "1.1.0",
-        "hash": "9cc2fc0d53208330263d3ef0d69a78af2b2a26b926b9df0903f9c9c2f03d2af8",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.1.0/decky-launch-options.zip",
-        "created": "2026-01-26T20:48:20Z",
-        "downloads": 349
-      },
-      {
-        "name": "1.0.0",
-        "hash": "f0514e73936541a40482be74e14c7445b978bd2345ea04bf4b1bedcfaec14e47",
-        "artifact": "https://github.com/Wurielle/decky-launch-options/releases/download/v1.0.0/decky-launch-options.zip",
-        "created": "2026-01-25T06:57:38Z",
-        "downloads": 368
+        "downloads": 14
       }
     ]
   },
@@ -399,42 +238,42 @@
     "image_url": "https://raw.githubusercontent.com/eugeniosegala/MAKO/refs/heads/main/plugin/assets/mako-logo.webp",
     "created": "2026-08-18T11:25:51Z",
     "updated": "2026-12-16T17:36:54Z",
-    "downloads": 137245,
+    "downloads": 138206,
     "versions": [
       {
         "name": "5.8.0",
         "hash": "2a99d7db4ac204a629ccf8518ff9bd997adfc52f2420193b7e5d64109830df26",
         "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.8.0/MAKO-Decky-v5.8.0.zip",
         "created": "2026-12-16T17:36:54Z",
-        "downloads": 8951
+        "downloads": 9895
       },
       {
         "name": "5.5.0",
         "hash": "ef847cabed7effb96e7bb0707973996d3264856776702f6a4815d5d30092b2b7",
         "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.5.0/MAKO-Decky-v5.5.0.zip",
         "created": "2026-11-30T16:49:44Z",
-        "downloads": 25736
+        "downloads": 25749
       },
       {
         "name": "5.0.0",
         "hash": "26188b2c1f7152292acf13c155987a29a4e32f27609b00584fa80064ff78f9ae",
         "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v5.0.0/MAKO-Decky-v5.0.0.zip",
         "created": "2026-11-12T17:35:51Z",
-        "downloads": 19914
+        "downloads": 19915
       },
       {
         "name": "4.6.0",
         "hash": "ed111c166629aa8399d9ec18c04b2271bce9620b710d6a92a6a67346adc176da",
         "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v4.6.0/MAKO-Decky-v4.6.0.zip",
         "created": "2026-10-21T14:11:41Z",
-        "downloads": 14795
+        "downloads": 14796
       },
       {
         "name": "4.5.0",
         "hash": "f6371f9c0cd571e1c92127b60147cce8c1a5a216ff6a31923cee2e070265f7b8",
         "artifact": "https://github.com/eugeniosegala/MAKO/releases/download/plugin-v4.5.0/MAKO-Decky-v4.5.0.zip",
         "created": "2026-10-13T11:47:43Z",
-        "downloads": 7181
+        "downloads": 7183
       },
       {
         "name": "4.0.0",
@@ -521,14 +360,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Storage%20Cleaner-9880dcffdd7e9f7db4b7016aec1b6553ffcb1614da3abcb7d608aa1e9d6fb6d6.png",
     "created": "2023-03-27T22:13:58Z",
     "updated": "2024-10-22T18:43:44Z",
-    "downloads": 471895,
+    "downloads": 472015,
     "versions": [
       {
         "name": "1.4.0",
         "hash": "1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591.zip",
         "created": "2024-10-22T18:43:44Z",
-        "downloads": 306603
+        "downloads": 306723
       },
       {
         "name": "1.3.1",
@@ -599,14 +438,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CSS%20Loader-521e6e0b59bd89ba3632f15b7a1463cb96127a8a43449d487a4e49b1f1cbafe2.png",
     "created": "2023-04-06T02:44:54Z",
     "updated": "2026-10-19T23:43:49Z",
-    "downloads": 1708935,
+    "downloads": 1709378,
     "versions": [
       {
         "name": "2.1.3",
         "hash": "99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231.zip",
         "created": "2026-10-19T23:43:49Z",
-        "downloads": 60446
+        "downloads": 60889
       },
       {
         "name": "2.1.2",
@@ -825,14 +664,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Pause%20Games-14da87b69a6682d5cee6644f03daa6e4b13655ef96061f097d963ac84a5ef9af.jpg",
     "created": "2022-08-17T20:32:47Z",
     "updated": "2026-10-20T15:04:35Z",
-    "downloads": 3477,
+    "downloads": 3499,
     "versions": [
       {
         "name": "1.0.3",
         "hash": "4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62.zip",
         "created": "2026-10-20T15:04:35Z",
-        "downloads": 3466
+        "downloads": 3488
       },
       {
         "name": "1.0.2",
@@ -924,14 +763,14 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Terminal.png",
     "created": "2023-08-17T21:45:54Z",
     "updated": "2025-07-02T13:58:39Z",
-    "downloads": 43504,
+    "downloads": 43508,
     "versions": [
       {
         "name": "0.5.3",
         "hash": "7bd8765ca57663a24178b05687acb52c3723518ac9eac1c14419a87904c0a872",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7bd8765ca57663a24178b05687acb52c3723518ac9eac1c14419a87904c0a872.zip",
         "created": "2025-07-02T13:58:39Z",
-        "downloads": 16227
+        "downloads": 16231
       },
       {
         "name": "0.5.2",
@@ -989,14 +828,52 @@
     "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SteamGridDB-1a938447c46d3d7816c87181c20b96ca438840cbdbb556c13c37cf1f923b3512.png",
     "created": "2026-12-18T09:00:21Z",
     "updated": "2026-12-18T09:00:21Z",
-    "downloads": 325,
+    "downloads": 478,
     "versions": [
       {
         "name": "1.9.0-2560f68",
         "hash": "3ae09be67799547ef8d7f56abea52cabbb3bedbd4c4358da47bee838897ff5e5",
         "artifact": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3ae09be67799547ef8d7f56abea52cabbb3bedbd4c4358da47bee838897ff5e5.zip",
         "created": "2026-12-18T09:00:21Z",
-        "downloads": 325
+        "downloads": 478
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Remove Decky Warnings",
+    "author": "JD",
+    "description": "Removes Decky Loader's third-party plugin install warning and custom plugin store warning.",
+    "tags": [
+      "utilities",
+      "decky",
+      "warnings"
+    ],
+    "image_url": "",
+    "created": "2026-10-31T00:05:31Z",
+    "updated": "2026-11-13T02:17:33Z",
+    "downloads": 951,
+    "versions": [
+      {
+        "name": "1.0.2",
+        "hash": "8a983cf1e9f116658f62aa9aca57ac8d665a4f68a54a6d53cfd186d05dbecadc",
+        "artifact": "https://github.com/JDLKMR/Remove-Decky-Warnings/releases/download/v1.0.2/Remove-Decky-Warnings.zip",
+        "created": "2026-11-13T02:17:33Z",
+        "downloads": 701
+      },
+      {
+        "name": "1.0.1",
+        "hash": "41041a49a833bc9517e97a9b0346e14060dd4c99950e1fa62c92a2613a3c1f5b",
+        "artifact": "https://github.com/JDLKMR/Remove-Decky-Warnings/releases/download/v1.0.1/Remove-Decky-Warnings.zip",
+        "created": "2026-11-12T09:53:56Z",
+        "downloads": 94
+      },
+      {
+        "name": "1.0.0",
+        "hash": "5e2af634d6084265237d7e99e9b677ee3b767b4dcd5aaca049c096b2740b0e44",
+        "artifact": "https://github.com/JDLKMR/Remove-Decky-Warnings/releases/download/v1.0.0/Remove-Decky-Warnings.zip",
+        "created": "2026-10-31T00:05:31Z",
+        "downloads": 156
       }
     ]
   }

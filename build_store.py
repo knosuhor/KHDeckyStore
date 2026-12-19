@@ -227,8 +227,8 @@ def github_plugin(config, cache, stats):
         # Decky matches installed plugins by this exact plugin.json name.
         "name": name,
         "author": metadata.get("author", ""),
-        "description": publish.get("description", ""),
-        "tags": publish.get("tags", ["utilities"]),
+        "description": config.get("description", publish.get("description", "")),
+        "tags": config.get("tags", publish.get("tags", ["utilities"])),
         "image_url": config.get("image_url") or publish.get("image", ""),
         "created": min(version["created"] for version in versions),
         "updated": max(version["created"] for version in versions),

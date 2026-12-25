@@ -1,6 +1,6 @@
 # Refreshes the mixed GitHub/stable/testing catalog from store.json every hour. Old versions stay; a version
-# that vanishes upstream stops the run instead. SteamGridDB remains pinned to its reviewed testing version until
-# store.json is changed deliberately. Download-only changes wait for the Monday run and manual dispatch; new
+# that vanishes upstream stops the run instead. SteamGridDB follows the stable channel; optional version pins
+# remain supported in store.json. Download-only changes wait for the Monday run and manual dispatch; new
 # releases, hashes, artifacts and metadata are committed hourly. GitHub Pages republishes plugins.json and Worker serves it.
 name: Refresh store
 

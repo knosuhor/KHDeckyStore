@@ -67,9 +67,8 @@
     {
       "id": 9,
       "type": "store",
-      "source": "testing",
-      "name": "SteamGridDB",
-      "version": "1.9.0-2560f68"
+      "source": "stable",
+      "name": "SteamGridDB"
     },
     {
       "id": 10,

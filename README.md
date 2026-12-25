@@ -40,13 +40,13 @@ The custom channel replaces the selected Deckbrew channel; it does not merge wit
 | [CSS Loader](https://github.com/DeckThemes/SDH-CssLoader) | Stable Deckbrew | Dynamic CSS themes for Steam UI |
 | [Pause Games](https://github.com/wynn1212/sdh-pausegames) | Stable Deckbrew | Pause and resume games |
 | [Decky File Manager](https://github.com/Ciphay/Decky-File-Manager) | GitHub releases | `2.2.2`; older tags with inconsistent versions or Beta package names are skipped |
-| [SteamGridDB](https://github.com/SteamGridDB/decky-steamgriddb) | **Testing Deckbrew, pinned** | `1.9.0-2560f68`; stable `1.8.1` does not work with the owner's current stable Steam |
+| [SteamGridDB](https://github.com/SteamGridDB/decky-steamgriddb) | Stable Deckbrew | Follows stable updates; `1.9.0` includes the merged new Steam UI fixes |
 | [Remove Decky Warnings](https://github.com/JDLKMR/Remove-Decky-Warnings) | GitHub releases | Removes third-party plugin and custom store warnings |
 | [LeGo2 Fan Control](https://github.com/codingadventures/LeGo2-Fan-Control) | GitHub releases | Normal ZIP, not debug. Root/direct EC access; do not run two fan controllers simultaneously, including Legion Go 2 Companion's fan control |
 
 > **Fan-control warning:** LeGo2 Fan Control uses root and writes directly to the Legion Go 2 embedded controller. Use only one fan controller at a time — do not combine it with Legion Go 2 Companion's fan control. Its unrestricted curves can bypass hardware thermal limits, so use sensible values.
 
-SteamGridDB is intentionally pinned in `store.json`. After testing a newer testing build, update its `version` value deliberately. Do not replace the pin with an unreviewed tracking of the plugin's `main` branch.
+SteamGridDB follows the stable Deckbrew channel. Stable `1.9.0` was published after PR #1234 merged and uses the same source commit (`ad8e414`) as the previously tested testing build.
 
 ## Refreshing
 
@@ -61,7 +61,7 @@ A missing plugin, a disappeared old version or a missing pinned version stops th
 | The **Store** tab keeps loading | Check the Worker URL, CORS preflight and that the handheld is online |
 | The Worker returns `Upstream returned 404` | Enable GitHub Pages and confirm the catalog URL above |
 | A new version is not there yet | Run **Refresh store** manually or wait for the hourly run |
-| SteamGridDB should move to another build | Test it first, then change its pinned `version` in `store.json` |
+| A SteamGridDB update is not visible | Run **Refresh store** manually; the plugin now follows the stable channel |
 
 Problem with a plugin? Open an issue in that plugin's repository. Problem with the store itself? [Open it here](https://github.com/knosuhor/KHDeckyStore/issues).
 

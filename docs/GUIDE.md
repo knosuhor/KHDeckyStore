@@ -37,13 +37,12 @@ A store entry filters one of the URLs in `sources` by the exact plugin name:
 {
   "id": 9,
   "type": "store",
-  "source": "testing",
-  "name": "SteamGridDB",
-  "version": "1.9.0-2560f68"
+  "source": "stable",
+  "name": "SteamGridDB"
 }
 ```
 
-Without `version`, all versions supplied by the upstream catalog are retained. With `version`, only that exact build is included. If the plugin or pinned build disappears, the build fails and leaves the previous `plugins.json` untouched.
+Without `version`, all versions supplied by the upstream catalog are retained. With `version`, only that exact build is included. If the plugin or pinned build disappears, the build fails and leaves the previous `plugins.json` untouched. The actual SteamGridDB entry has no pin and follows stable; stable `1.9.0` includes the merged PR #1234 fixes.
 
 Deckbrew entries normally omit `artifact`, because Decky falls back to `https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/<hash>.zip`. The generator makes that URL explicit. This lets the custom Worker pass the artifact through `/versions` too.
 
